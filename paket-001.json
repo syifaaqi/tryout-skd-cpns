@@ -1,0 +1,4140 @@
+{
+  "schemaVersion": "1.0",
+  "id": "SKD-20261225-001",
+  "title": "Tryout SKD CPNS 2026 — Paket 001",
+  "releaseDate": "2026-12-25",
+  "regulation": {
+    "name": "KepmenPANRB Nomor 674 Tahun 2026",
+    "url": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf",
+    "checkedAt": "2026-12-25",
+    "sections": "Lampiran I F; Lampiran II"
+  },
+  "durationMinutes": 100,
+  "accessibleDurationMinutes": 130,
+  "passingGrades": {
+    "general": {
+      "TWK": 65,
+      "TIU": 80,
+      "TKP": 166
+    },
+    "cumLaudeDiaspora": {
+      "total": 311,
+      "TIU": 85
+    },
+    "disabilityPapua": {
+      "total": 286,
+      "TIU": 60
+    },
+    "athlete": null
+  },
+  "blueprint": {
+    "TWK": {
+      "Nasionalisme": 6,
+      "Integritas": 6,
+      "Bela negara": 6,
+      "Empat konsensus kebangsaan": 6,
+      "Bahasa Indonesia": 6
+    },
+    "TIU": {
+      "Silogisme": 3,
+      "Penalaran induktif": 3,
+      "Analitis": 4,
+      "Berhitung": 4,
+      "Deret angka": 4,
+      "Perbandingan kuantitatif": 4,
+      "Soal cerita": 5,
+      "Figural serial": 3,
+      "Figural analogi": 3,
+      "Figural matriks": 2
+    },
+    "TKP": {
+      "Pelayanan publik": 8,
+      "Jejaring kerja": 8,
+      "Sosial budaya": 7,
+      "Adaptasi TIK": 7,
+      "Profesionalisme": 8,
+      "Anti radikalisme": 7
+    }
+  },
+  "notice": "Soal latihan orisinal, bukan soal resmi atau bocoran BKN. Distribusi subtopik merupakan rancangan latihan, bukan kuota resmi. Bobot TKP adalah estimasi latihan.",
+  "questions": [
+    {
+      "id": "SKD-20261225-001-TWK-01",
+      "section": "TWK",
+      "topic": "Nasionalisme",
+      "difficulty": "mixed",
+      "prompt": "Sebuah desa menerima pendatang yang berbeda bahasa dan adat. Panitia perayaan kemerdekaan ingin memperkuat persatuan. Langkah paling tepat adalah ...",
+      "options": [
+        {
+          "id": "c0d848a2abaaaabc",
+          "text": "Menyerahkan acara hanya kepada warga lama",
+          "score": 0
+        },
+        {
+          "id": "eff181437f34fdb1",
+          "text": "Mengundang seluruh warga untuk merancang acara bersama dengan ruang bagi beragam budaya",
+          "score": 5
+        },
+        {
+          "id": "9329104ad6eea2f3",
+          "text": "Menghapus semua unsur budaya daerah",
+          "score": 0
+        },
+        {
+          "id": "00434a3d94d3cc20",
+          "text": "Membagi kegiatan menurut asal daerah",
+          "score": 0
+        },
+        {
+          "id": "62d03dcd87efa9b0",
+          "text": "Mewajibkan pendatang mengikuti seluruh adat setempat",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "eff181437f34fdb1",
+      "explanation": "Persatuan dibangun lewat partisipasi setara sambil menghargai keberagaman.",
+      "fingerprint": "5dc7e5ec0dc3b236fa2b22128647a295d6130c966068be4177bc4333cd75b451"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-02",
+      "section": "TWK",
+      "topic": "Nasionalisme",
+      "difficulty": "mixed",
+      "prompt": "Dalam forum pemuda, ada usulan membeli produk lokal walaupun beberapa produsen belum memenuhi standar keselamatan. Sikap nasionalisme yang tepat adalah ...",
+      "options": [
+        {
+          "id": "dc691e8f43f7fd56",
+          "text": "Membeli semua produk lokal tanpa pertimbangan",
+          "score": 0
+        },
+        {
+          "id": "78ba8e373e7bbf6c",
+          "text": "Mendukung produk lokal yang memenuhi standar sekaligus membantu peningkatan kualitas",
+          "score": 5
+        },
+        {
+          "id": "3b114e8cbaa985df",
+          "text": "Memilih barang berdasarkan asal produsen saja",
+          "score": 0
+        },
+        {
+          "id": "6ffa12b18bef0d93",
+          "text": "Membiarkan standar kualitas ditentukan popularitas",
+          "score": 0
+        },
+        {
+          "id": "04aba15f4fa1d941",
+          "text": "Menolak seluruh barang impor dalam semua keadaan",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "78ba8e373e7bbf6c",
+      "explanation": "Cinta produk dalam negeri tidak mengabaikan keselamatan dan kualitas.",
+      "fingerprint": "4f61d016d48c51f01f1e03278496438f003f23f552cb4cb48bf9920676002853"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-03",
+      "section": "TWK",
+      "topic": "Nasionalisme",
+      "difficulty": "mixed",
+      "prompt": "Tim sekolah mewakili Indonesia di kompetisi internasional. Bagaimana menunjukkan identitas nasional secara konstruktif?",
+      "options": [
+        {
+          "id": "cfc56099df8e540e",
+          "text": "Menolak berinteraksi dengan peserta asing",
+          "score": 0
+        },
+        {
+          "id": "f78d178327a0006e",
+          "text": "Hanya membicarakan kelemahan negara lain",
+          "score": 0
+        },
+        {
+          "id": "4b3d1fd28f6b76b2",
+          "text": "Menyembunyikan asal negara agar mudah diterima",
+          "score": 0
+        },
+        {
+          "id": "d97cae48931d4aa3",
+          "text": "Mengklaim budaya negara lain sebagai milik sendiri",
+          "score": 0
+        },
+        {
+          "id": "6ff52d24e7548393",
+          "text": "Menampilkan budaya Indonesia dengan percaya diri serta menghormati budaya peserta lain",
+          "score": 5
+        }
+      ],
+      "bestOptionId": "6ff52d24e7548393",
+      "explanation": "Identitas nasional dapat dipertahankan tanpa merendahkan bangsa lain.",
+      "fingerprint": "60c1e9e6a233c790682220fb7cec0a64caa07790d4a63e5b8a0f6630026eb662"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-04",
+      "section": "TWK",
+      "topic": "Nasionalisme",
+      "difficulty": "mixed",
+      "prompt": "Informasi belum terverifikasi tentang konflik antardaerah beredar di grup warga. Respons paling mendukung persatuan adalah ...",
+      "options": [
+        {
+          "id": "914c700fe9ca60f9",
+          "text": "Menyebarkan kabar agar warga bersiap curiga",
+          "score": 0
+        },
+        {
+          "id": "961725673f21e819",
+          "text": "Meminta semua orang keluar dari grup",
+          "score": 0
+        },
+        {
+          "id": "ca20e7ebbf7aa0f6",
+          "text": "Membalas dengan rumor yang menguntungkan daerah sendiri",
+          "score": 0
+        },
+        {
+          "id": "93324cd25b3137f0",
+          "text": "Menganggap seluruh warga daerah tertentu bersalah",
+          "score": 0
+        },
+        {
+          "id": "ec4f215a9a202ab5",
+          "text": "Memeriksa sumber dan mengajak warga tidak menyebarkan kabar yang memicu permusuhan",
+          "score": 5
+        }
+      ],
+      "bestOptionId": "ec4f215a9a202ab5",
+      "explanation": "Verifikasi informasi dan pencegahan prasangka membantu menjaga persatuan.",
+      "fingerprint": "114a0074c2dff7c1742278845d099d9f137f7a5c5263aa194bdfdadfbcb98f33"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-05",
+      "section": "TWK",
+      "topic": "Nasionalisme",
+      "difficulty": "mixed",
+      "prompt": "Dalam pengembangan pariwisata, warga mengkhawatirkan hilangnya bahasa daerah. Kebijakan yang sejalan dengan nasionalisme adalah ...",
+      "options": [
+        {
+          "id": "41a8843a3445c061",
+          "text": "Melarang penggunaan bahasa daerah di sekolah dan rumah",
+          "score": 0
+        },
+        {
+          "id": "327c1021b6b8ace4",
+          "text": "Mengganti bahasa Indonesia dengan bahasa asing",
+          "score": 0
+        },
+        {
+          "id": "83b325ca420d7eac",
+          "text": "Menutup seluruh akses wisatawan",
+          "score": 0
+        },
+        {
+          "id": "65ef59595ddfc16a",
+          "text": "Menyerahkan pelestarian hanya kepada wisatawan",
+          "score": 0
+        },
+        {
+          "id": "78f12e09c28db81b",
+          "text": "Melibatkan warga melestarikan bahasa daerah sambil memakai bahasa Indonesia untuk komunikasi bersama",
+          "score": 5
+        }
+      ],
+      "bestOptionId": "78f12e09c28db81b",
+      "explanation": "Keberagaman bahasa daerah dan bahasa persatuan dapat diperkuat bersamaan.",
+      "fingerprint": "2f53e29c95ff21da743b8325159e74acb82a2867fe8dc4dcf040419b332ffe8e"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-06",
+      "section": "TWK",
+      "topic": "Nasionalisme",
+      "difficulty": "mixed",
+      "prompt": "Dua kelompok relawan berbeda daerah berselisih karena masing-masing ingin namanya paling menonjol. Penyelesaian terbaik ialah ...",
+      "options": [
+        {
+          "id": "76023a382df720b6",
+          "text": "Memilih kelompok yang berasal dari daerah terbesar",
+          "score": 0
+        },
+        {
+          "id": "5dc931714ff9096a",
+          "text": "Membatalkan bantuan untuk menghindari konflik",
+          "score": 0
+        },
+        {
+          "id": "1b90bbc001db1fbe",
+          "text": "Menyatukan target bantuan dan membagi penghargaan berdasarkan kontribusi nyata",
+          "score": 5
+        },
+        {
+          "id": "e26c849180427de9",
+          "text": "Membagi korban berdasarkan asal relawan",
+          "score": 0
+        },
+        {
+          "id": "75d4f5e9853cc263",
+          "text": "Memberikan seluruh penghargaan kepada kelompok pertama",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "1b90bbc001db1fbe",
+      "explanation": "Kepentingan bersama diutamakan daripada kebanggaan kelompok yang eksklusif.",
+      "fingerprint": "b8af29a4eb2a77895daa261d1f3730eb94b0f31573b1237738d9b44b4939d1db"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-07",
+      "section": "TWK",
+      "topic": "Integritas",
+      "difficulty": "mixed",
+      "prompt": "Petugas menemukan selisih kas karena kesalahannya sendiri. Atasan belum mengetahuinya. Tindakan paling berintegritas adalah ...",
+      "options": [
+        {
+          "id": "4f0449ef68a2cf37",
+          "text": "Mencatat dan melaporkan selisih serta memperbaiki sesuai prosedur",
+          "score": 5
+        },
+        {
+          "id": "1639dce59eaf50cf",
+          "text": "Menyalahkan petugas sebelumnya",
+          "score": 0
+        },
+        {
+          "id": "a36923be7ed78eb8",
+          "text": "Mengubah angka agar laporan seimbang",
+          "score": 0
+        },
+        {
+          "id": "46cc1198f08cd6de",
+          "text": "Menunggu audit baru menjelaskan",
+          "score": 0
+        },
+        {
+          "id": "8b4d341081f92860",
+          "text": "Menutup selisih dengan uang pribadi tanpa catatan",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "4f0449ef68a2cf37",
+      "explanation": "Kejujuran dan akuntabilitas menuntut pengungkapan kesalahan serta koreksi terdokumentasi.",
+      "fingerprint": "b824a94e24080d62c560f4fb988f33063c44a290aceee3b53c61983015c35bef"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-08",
+      "section": "TWK",
+      "topic": "Integritas",
+      "difficulty": "mixed",
+      "prompt": "Seorang teman meminta bocoran kriteria seleksi yang belum boleh dipublikasikan. Apa tindakan tepat?",
+      "options": [
+        {
+          "id": "21096a32f4a936d4",
+          "text": "Memberi informasi karena teman tidak akan membocorkan",
+          "score": 0
+        },
+        {
+          "id": "293854d7ee3c03f7",
+          "text": "Mengirim dokumen dengan nama pengirim disembunyikan",
+          "score": 0
+        },
+        {
+          "id": "f0423d5fedc84df2",
+          "text": "Memberi hanya beberapa kriteria secara lisan",
+          "score": 0
+        },
+        {
+          "id": "3582e8b7d6209966",
+          "text": "Menolak dan mengarahkan teman ke kanal pengumuman resmi",
+          "score": 5
+        },
+        {
+          "id": "77ec9ef9c786394d",
+          "text": "Meminta imbalan sebelum membantu",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "3582e8b7d6209966",
+      "explanation": "Integritas menjaga kerahasiaan dan perlakuan setara.",
+      "fingerprint": "48caa0bc3237685670afb499dc40182d18d108497963bfd2ee7cd7c722570b37"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-09",
+      "section": "TWK",
+      "topic": "Integritas",
+      "difficulty": "mixed",
+      "prompt": "Saat rapat, pimpinan meminta angka capaian dinaikkan agar tampak memenuhi target. Respons yang tepat ialah ...",
+      "options": [
+        {
+          "id": "71a44fe6bd35d564",
+          "text": "Menyajikan laporan tanpa menyebut adanya selisih",
+          "score": 0
+        },
+        {
+          "id": "9f9f779845bab61d",
+          "text": "Menyetujui karena pimpinan bertanggung jawab",
+          "score": 0
+        },
+        {
+          "id": "c735ee1edf7d4a10",
+          "text": "Menghapus data yang rendah",
+          "score": 0
+        },
+        {
+          "id": "064aa968e4e096ec",
+          "text": "Menunjukkan data sebenarnya dan mengusulkan rencana perbaikan",
+          "score": 5
+        },
+        {
+          "id": "e507294a18c3ec95",
+          "text": "Menaikkan angka sementara",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "064aa968e4e096ec",
+      "explanation": "Pelaporan harus sesuai fakta; perbaikan kinerja tidak dilakukan melalui manipulasi.",
+      "fingerprint": "51a78bfd415d33c989e81fd67d263f2ef59ae7a909f510dbf4f5d1a881f916af"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-10",
+      "section": "TWK",
+      "topic": "Integritas",
+      "difficulty": "mixed",
+      "prompt": "Panitia pengadaan menyadari salah satu peserta tender adalah anggota keluarganya. Ia sebaiknya ...",
+      "options": [
+        {
+          "id": "9869c952d5be58c7",
+          "text": "Meminta keluarga merahasiakan hubungan",
+          "score": 0
+        },
+        {
+          "id": "fe106fc78f766794",
+          "text": "Memberi nilai lebih rendah agar tampak netral",
+          "score": 0
+        },
+        {
+          "id": "59850d7f98a581e5",
+          "text": "Mengungkap konflik kepentingan dan tidak ikut mengambil keputusan terkait",
+          "score": 5
+        },
+        {
+          "id": "391f3c53d29fafd1",
+          "text": "Tetap menilai tanpa memberi tahu karena merasa objektif",
+          "score": 0
+        },
+        {
+          "id": "c91febc28104e456",
+          "text": "Membatalkan semua tender tanpa prosedur",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "59850d7f98a581e5",
+      "explanation": "Mengelola konflik kepentingan melindungi objektivitas dan kepercayaan.",
+      "fingerprint": "27f8c26d0419f8017cafb161a11bbf3e1a467fdfb186045d5ae2560e3c09b960"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-11",
+      "section": "TWK",
+      "topic": "Integritas",
+      "difficulty": "mixed",
+      "prompt": "Dalam tugas kelompok, seorang anggota mengklaim pekerjaan rekan sebagai hasil sendiri. Sikap yang mencerminkan integritas adalah ...",
+      "options": [
+        {
+          "id": "d727ffb26829107a",
+          "text": "Membalas dengan mengklaim pekerjaan lain",
+          "score": 0
+        },
+        {
+          "id": "acfdfb4f40fe9f0f",
+          "text": "Menghapus seluruh nama anggota",
+          "score": 0
+        },
+        {
+          "id": "620e249ba3fd34fe",
+          "text": "Mengoreksi atribusi dengan bukti dan memberi pengakuan sesuai kontribusi",
+          "score": 5
+        },
+        {
+          "id": "b64d40988619faae",
+          "text": "Mengumumkan tuduhan tanpa memeriksa bukti",
+          "score": 0
+        },
+        {
+          "id": "c087a867e93ee9d2",
+          "text": "Mengabaikan selama kelompok mendapat nilai",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "620e249ba3fd34fe",
+      "explanation": "Pengakuan atas kontribusi harus jujur, adil, dan berdasar fakta.",
+      "fingerprint": "ede344ce4813abb6bdbc7af7b7d6b558059afbf73ff202f062524084728a0195"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-12",
+      "section": "TWK",
+      "topic": "Integritas",
+      "difficulty": "mixed",
+      "prompt": "Penerima layanan memberi hadiah setelah urusan selesai. Petugas mengetahui kebijakan kantornya melarang hadiah terkait layanan. Ia sebaiknya ...",
+      "options": [
+        {
+          "id": "dd514749fa9d2989",
+          "text": "Menolak dengan sopan dan mengikuti prosedur pelaporan jika diperlukan",
+          "score": 5
+        },
+        {
+          "id": "16eebdb5fe9e5ed6",
+          "text": "Membagikan hadiah ke tim supaya adil",
+          "score": 0
+        },
+        {
+          "id": "76f93b73310ebf98",
+          "text": "Menerima jika nilainya kecil tanpa memeriksa kebijakan",
+          "score": 0
+        },
+        {
+          "id": "c281b6384f915944",
+          "text": "Menukar hadiah dengan bantuan pribadi",
+          "score": 0
+        },
+        {
+          "id": "53ebf7d54b1a0e4f",
+          "text": "Menerima karena layanan sudah selesai",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "dd514749fa9d2989",
+      "explanation": "Kepatuhan pada aturan dan pencegahan konflik kepentingan tetap berlaku setelah layanan selesai.",
+      "fingerprint": "b28d2e42ae5b92f3dd2031d17b77e748fef1ee4a05d1e09e7dfd030c621fad65"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-13",
+      "section": "TWK",
+      "topic": "Bela negara",
+      "difficulty": "mixed",
+      "prompt": "Saat banjir, warga terlatih pertolongan pertama ingin membantu. Bentuk bela negara yang tepat ialah ...",
+      "options": [
+        {
+          "id": "c53a4ac2b3cfbf2f",
+          "text": "Mengabaikan instruksi evakuasi demi dokumentasi",
+          "score": 0
+        },
+        {
+          "id": "1ba9bb3f4209d10a",
+          "text": "Memasuki zona berbahaya tanpa koordinasi",
+          "score": 0
+        },
+        {
+          "id": "a7660b7f9d321b69",
+          "text": "Menahan bantuan untuk kelompok tertentu",
+          "score": 0
+        },
+        {
+          "id": "b01ddd159148bdd4",
+          "text": "Menyebarkan informasi korban tanpa izin",
+          "score": 0
+        },
+        {
+          "id": "571734193e86e857",
+          "text": "Berkoordinasi dengan petugas dan membantu sesuai kompetensi serta keselamatan",
+          "score": 5
+        }
+      ],
+      "bestOptionId": "571734193e86e857",
+      "explanation": "Bela negara mencakup tanggung jawab warga menjaga keselamatan masyarakat sesuai peran.",
+      "fingerprint": "c78f89e5d45de20d18a5852e1d01220917a5ddd8212c24e80744d2378d15cd44"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-14",
+      "section": "TWK",
+      "topic": "Bela negara",
+      "difficulty": "mixed",
+      "prompt": "Seorang programmer menemukan indikasi celah keamanan pada portal layanan pemerintah. Langkah bertanggung jawab ialah ...",
+      "options": [
+        {
+          "id": "d61da81a584ae715",
+          "text": "Mempublikasikan data pengguna untuk membuktikan celah",
+          "score": 0
+        },
+        {
+          "id": "ce08b6737cc1c20b",
+          "text": "Mencoba mengambil seluruh data",
+          "score": 0
+        },
+        {
+          "id": "2e481b69f15bef00",
+          "text": "Melaporkan melalui kanal resmi keamanan tanpa mengekspos data",
+          "score": 5
+        },
+        {
+          "id": "e9840736a72b72a3",
+          "text": "Menawarkan informasi kepada pihak yang tidak berwenang",
+          "score": 0
+        },
+        {
+          "id": "bc9e9134220bd66e",
+          "text": "Mengabaikan karena bukan pegawai instansi",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "2e481b69f15bef00",
+      "explanation": "Kontribusi keahlian secara bertanggung jawab melindungi layanan dan kepentingan publik.",
+      "fingerprint": "2cf06883ba70a02c8cafd53e751f04264cc18742412ce75664e7fd99f59ccf8f"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-15",
+      "section": "TWK",
+      "topic": "Bela negara",
+      "difficulty": "mixed",
+      "prompt": "Ajakan di media sosial meminta warga merusak fasilitas umum sebagai bentuk patriotisme. Sikap tepat ialah ...",
+      "options": [
+        {
+          "id": "d15d3fa247f6c41c",
+          "text": "Menganggap aturan tidak berlaku saat berpendapat",
+          "score": 0
+        },
+        {
+          "id": "ca82b0ed221b6b7e",
+          "text": "Menolak perusakan dan menyampaikan aspirasi melalui cara damai sesuai hukum",
+          "score": 5
+        },
+        {
+          "id": "40460fe1aa946c7f",
+          "text": "Merekam dan mendorong aksi merusak",
+          "score": 0
+        },
+        {
+          "id": "e68d78472ef89394",
+          "text": "Mendukung perusakan jika tidak tertangkap",
+          "score": 0
+        },
+        {
+          "id": "5906272cc1169a02",
+          "text": "Mengikuti karena mengatasnamakan negara",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "ca82b0ed221b6b7e",
+      "explanation": "Bela negara tidak membenarkan perusakan atau kekerasan; aspirasi dapat disalurkan secara sah.",
+      "fingerprint": "9b34decc558f011eb00bcc98d6a5103554088416d62a87a2caaf868b5f6267ea"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-16",
+      "section": "TWK",
+      "topic": "Bela negara",
+      "difficulty": "mixed",
+      "prompt": "Warga pesisir diajak memantau kerusakan mangrove. Kontribusi yang sejalan dengan bela negara adalah ...",
+      "options": [
+        {
+          "id": "43eeaed26fcb90e9",
+          "text": "Mengambil hasil mangrove sebagai kompensasi",
+          "score": 0
+        },
+        {
+          "id": "1d374e663b3b892a",
+          "text": "Menyembunyikan temuan dari aparat",
+          "score": 0
+        },
+        {
+          "id": "b8d01c8fb2bb0982",
+          "text": "Menyalahkan kelompok tertentu tanpa bukti",
+          "score": 0
+        },
+        {
+          "id": "9f8601dec32cca55",
+          "text": "Melapor melalui jalur resmi dan ikut konservasi sesuai arahan",
+          "score": 5
+        },
+        {
+          "id": "307cbc5f4e04f942",
+          "text": "Mengusir semua pengunjung dengan paksa",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "9f8601dec32cca55",
+      "explanation": "Menjaga lingkungan dan sumber daya merupakan kontribusi terhadap kepentingan nasional.",
+      "fingerprint": "597c910bacf17d366798aef1444ed8fd4bf27b5593ba61de9f76632103fb2db9"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-17",
+      "section": "TWK",
+      "topic": "Bela negara",
+      "difficulty": "mixed",
+      "prompt": "Siswa ingin mengembangkan kemampuan awal bela negara. Kegiatan yang paling relevan adalah ...",
+      "options": [
+        {
+          "id": "54f349fc61a50033",
+          "text": "Mempelajari kesiapsiagaan bencana, disiplin, dan tanggung jawab sosial",
+          "score": 5
+        },
+        {
+          "id": "7311aebf432adfb2",
+          "text": "Menghafal slogan tanpa tindakan",
+          "score": 0
+        },
+        {
+          "id": "f66bea71585ec96e",
+          "text": "Mengambil alih tugas aparat sendiri",
+          "score": 0
+        },
+        {
+          "id": "2fbdbe345a084201",
+          "text": "Mengutamakan kekuatan fisik tanpa etika",
+          "score": 0
+        },
+        {
+          "id": "1c697ec4df17ae1b",
+          "text": "Menolak kerja sama dengan siswa berbeda latar",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "54f349fc61a50033",
+      "explanation": "Kesiapan, kedisiplinan, dan kepedulian sosial sesuai peran warga.",
+      "fingerprint": "6557cfefb2f298dc51b7cc131df90cfc8d07db53a47c126a1a8f5deba9f6e63e"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-18",
+      "section": "TWK",
+      "topic": "Bela negara",
+      "difficulty": "mixed",
+      "prompt": "Seorang warga melihat fasilitas air bersih rusak akibat vandalisme. Tindakan tepat ialah ...",
+      "options": [
+        {
+          "id": "9af23ceae0a4354e",
+          "text": "Menghukum pelaku sendiri tanpa proses",
+          "score": 0
+        },
+        {
+          "id": "6c1116e868b288cd",
+          "text": "Melapor dan mendukung perbaikan melalui mekanisme yang aman",
+          "score": 5
+        },
+        {
+          "id": "95cfc3749f29b187",
+          "text": "Menutup akses air bagi warga lain",
+          "score": 0
+        },
+        {
+          "id": "4088ddf8426d534c",
+          "text": "Mengunggah identitas terduga pelaku tanpa verifikasi",
+          "score": 0
+        },
+        {
+          "id": "c82074d1dc757de3",
+          "text": "Menggunakan fasilitas rusak hingga makin parah",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "6c1116e868b288cd",
+      "explanation": "Melindungi fasilitas publik dan menghormati proses hukum mendukung keselamatan bersama.",
+      "fingerprint": "f6f52720df8644096dead837e4596638d5e853defa865e64826b695bcb4bb298"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-19",
+      "section": "TWK",
+      "topic": "Empat konsensus kebangsaan",
+      "difficulty": "mixed",
+      "prompt": "Musyawarah warga buntu karena dua usulan sama kuat. Praktik yang paling mencerminkan sila keempat Pancasila ialah ...",
+      "options": [
+        {
+          "id": "c55b38b53974aae9",
+          "text": "Membuka dialog berbasis alasan dan menggunakan mekanisme keputusan yang disepakati jika mufakat tidak tercapai",
+          "score": 5
+        },
+        {
+          "id": "8a7d2db50f13126d",
+          "text": "Melarang pihak minoritas menyampaikan alasan",
+          "score": 0
+        },
+        {
+          "id": "32ed406a8038b361",
+          "text": "Memberi suara tambahan pada warga kaya",
+          "score": 0
+        },
+        {
+          "id": "654504c03120b807",
+          "text": "Mengakhiri rapat tanpa keputusan selamanya",
+          "score": 0
+        },
+        {
+          "id": "7737683d0fd8964f",
+          "text": "Memaksakan pilihan ketua",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "c55b38b53974aae9",
+      "explanation": "Musyawarah mengutamakan hikmat kebijaksanaan dan kesempatan berpendapat yang adil.",
+      "fingerprint": "0e35fe2367682733c7a8c0692897cc32b9be46d8368e3a6113b12c98d0988459"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-20",
+      "section": "TWK",
+      "topic": "Empat konsensus kebangsaan",
+      "difficulty": "mixed",
+      "prompt": "Suatu kebijakan daerah hendak meniadakan layanan bagi warga karena keyakinannya. Prinsip konstitusional yang paling langsung relevan ialah ...",
+      "options": [
+        {
+          "id": "c50df2f401fb0d2d",
+          "text": "Hak daerah menghapus hak konstitusional",
+          "score": 0
+        },
+        {
+          "id": "e7bf7fe2f61aa7d4",
+          "text": "Keutamaan kebijakan daerah di atas konstitusi",
+          "score": 0
+        },
+        {
+          "id": "1bb37aa428abfaf5",
+          "text": "Kewajiban warga mengikuti keyakinan mayoritas",
+          "score": 0
+        },
+        {
+          "id": "a1796b3de97b3aa1",
+          "text": "Kesetaraan di hadapan hukum dan perlindungan hak tanpa diskriminasi",
+          "score": 5
+        },
+        {
+          "id": "129fc40c752e1e54",
+          "text": "Kebebasan pejabat memilih penerima layanan",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "a1796b3de97b3aa1",
+      "explanation": "UUD 1945 menjamin persamaan kedudukan dan perlindungan dari diskriminasi.",
+      "fingerprint": "9382059a76dc435246f8d9447caeb7aeae741506718e85b21aafcc26e2ede28f"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-21",
+      "section": "TWK",
+      "topic": "Empat konsensus kebangsaan",
+      "difficulty": "mixed",
+      "prompt": "Otonomi daerah dalam NKRI paling tepat dipahami sebagai ...",
+      "options": [
+        {
+          "id": "8a04139f50afd45d",
+          "text": "Kewenangan memisahkan diri secara sepihak",
+          "score": 0
+        },
+        {
+          "id": "e72d2fce71f6dfff",
+          "text": "Kedaulatan daerah yang setara dengan negara berdaulat",
+          "score": 0
+        },
+        {
+          "id": "af7df2aaff495a6d",
+          "text": "Penghapusan seluruh pemerintah pusat",
+          "score": 0
+        },
+        {
+          "id": "609ab896b654d9a9",
+          "text": "Kewenangan daerah mengabaikan konstitusi",
+          "score": 0
+        },
+        {
+          "id": "14aaf885b0a279ee",
+          "text": "Kewenangan daerah mengatur urusan tertentu dalam kerangka negara kesatuan",
+          "score": 5
+        }
+      ],
+      "bestOptionId": "14aaf885b0a279ee",
+      "explanation": "Otonomi dilaksanakan dalam satu negara kesatuan dengan pembagian kewenangan.",
+      "fingerprint": "0c7b8df95f3e6ffbb6309516b0489b728d99d398ed2ce67ab6bd6cda70893261"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-22",
+      "section": "TWK",
+      "topic": "Empat konsensus kebangsaan",
+      "difficulty": "mixed",
+      "prompt": "Apa penerapan semboyan Bhinneka Tunggal Ika dalam proyek lintas sekolah?",
+      "options": [
+        {
+          "id": "868a0671a2b472ef",
+          "text": "Menetapkan hanya satu budaya yang boleh ditampilkan",
+          "score": 0
+        },
+        {
+          "id": "04cf2c1217b0dc80",
+          "text": "Menyusun tujuan bersama dengan menghormati perbedaan tiap sekolah",
+          "score": 5
+        },
+        {
+          "id": "d523be3fd0f49ed6",
+          "text": "Mengelompokkan peserta tanpa interaksi",
+          "score": 0
+        },
+        {
+          "id": "a672c7d08616bbf4",
+          "text": "Melarang identitas sekolah tertentu",
+          "score": 0
+        },
+        {
+          "id": "233b44a4e177db35",
+          "text": "Mewajibkan keseragaman budaya semua peserta",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "04cf2c1217b0dc80",
+      "explanation": "Kesatuan tidak berarti menghapus keragaman.",
+      "fingerprint": "5dba6d416824881eaae673c5873adf3919b9d830d769705271cbcdf8924a0042"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-23",
+      "section": "TWK",
+      "topic": "Empat konsensus kebangsaan",
+      "difficulty": "mixed",
+      "prompt": "Dalam penganggaran fasilitas umum, penggunaan dana yang mencerminkan sila kelima adalah ...",
+      "options": [
+        {
+          "id": "7ff069459dc5f636",
+          "text": "Mempertimbangkan kebutuhan warga secara proporsional dan akses kelompok rentan",
+          "score": 5
+        },
+        {
+          "id": "54c93c858d7c27ea",
+          "text": "Membagi dana hanya pada wilayah pendukung pejabat",
+          "score": 0
+        },
+        {
+          "id": "19a39cb2fd81edb6",
+          "text": "Memberi semua dana kepada kelompok paling vokal",
+          "score": 0
+        },
+        {
+          "id": "ecdf35df9cd2bbbf",
+          "text": "Menetapkan akses berdasarkan kedekatan pribadi",
+          "score": 0
+        },
+        {
+          "id": "789fe4423dfce756",
+          "text": "Mengabaikan warga terpencil karena jumlahnya kecil",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "7ff069459dc5f636",
+      "explanation": "Keadilan sosial menghendaki manfaat yang adil dengan memperhatikan kebutuhan.",
+      "fingerprint": "aa20b93ce68c0ac963503e06d2b8b54cac8bb227c40aea0d17d57c8aad5a73dd"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-24",
+      "section": "TWK",
+      "topic": "Empat konsensus kebangsaan",
+      "difficulty": "mixed",
+      "prompt": "Dalam negara hukum, kebijakan pejabat yang bertentangan dengan UUD 1945 seharusnya ...",
+      "options": [
+        {
+          "id": "6defb54dbc1a4492",
+          "text": "Dianggap sah apabila populer",
+          "score": 0
+        },
+        {
+          "id": "49df3503c6684424",
+          "text": "Ditentukan oleh konflik fisik",
+          "score": 0
+        },
+        {
+          "id": "ee0a6d1393c3e748",
+          "text": "Dijalankan karena pejabat dipilih rakyat",
+          "score": 0
+        },
+        {
+          "id": "328f796d542f99e4",
+          "text": "Diuji dan diperbaiki melalui mekanisme hukum yang berwenang",
+          "score": 5
+        },
+        {
+          "id": "a07c1b0c197ae99b",
+          "text": "Dibiarkan sampai semua warga setuju",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "328f796d542f99e4",
+      "explanation": "Konstitusi membatasi kekuasaan dan sengketa diselesaikan menurut mekanisme hukum.",
+      "fingerprint": "1243b770f49e609f7cd2eb986e361510dc28e93fc596040edebf7e93364c1011"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-25",
+      "section": "TWK",
+      "topic": "Bahasa Indonesia",
+      "difficulty": "mixed",
+      "prompt": "Kalimat pengumuman yang paling efektif adalah ...",
+      "options": [
+        {
+          "id": "d8eea46a7263fc9c",
+          "text": "Peserta wajib membawa kartu ujian dan identitas asli.",
+          "score": 5
+        },
+        {
+          "id": "9b068486953e8429",
+          "text": "Para peserta-peserta diwajibkan untuk membawa kartu ujian.",
+          "score": 0
+        },
+        {
+          "id": "112e6a278f126d06",
+          "text": "Peserta wajib membawa kartu ujian dan serta identitas asli.",
+          "score": 0
+        },
+        {
+          "id": "afd250800f806798",
+          "text": "Untuk seluruh peserta diwajibkan agar membawa kartu ujian.",
+          "score": 0
+        },
+        {
+          "id": "aeddf3c4df3df413",
+          "text": "Kartu ujian wajib dibawa oleh peserta yang mana hadir.",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "d8eea46a7263fc9c",
+      "explanation": "Pilihan pertama jelas, hemat kata, dan memiliki subjek-predikat.",
+      "fingerprint": "7f437672d74357b1b2515b56b6c166c62e5e11c811cf4250c794b7dd8e7f4273"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-26",
+      "section": "TWK",
+      "topic": "Bahasa Indonesia",
+      "difficulty": "mixed",
+      "prompt": "Manakah kalimat yang menggunakan bentuk baku?",
+      "options": [
+        {
+          "id": "fa533f138cf0c354",
+          "text": "Tim menganalisis data sebelum menyusun rekomendase.",
+          "score": 0
+        },
+        {
+          "id": "003e57a98fb55e3d",
+          "text": "Tim menganalisa data sebelum menyusun rekomendasi.",
+          "score": 0
+        },
+        {
+          "id": "724fea3d154c6b0b",
+          "text": "Team menganalisis data sebelum menyusun rekomendasi.",
+          "score": 0
+        },
+        {
+          "id": "fa3b6d2d70ad5a26",
+          "text": "Tim menganalisa data sebelum menyusun rekomendase.",
+          "score": 0
+        },
+        {
+          "id": "0696608f13b642dc",
+          "text": "Tim menganalisis data sebelum menyusun rekomendasi.",
+          "score": 5
+        }
+      ],
+      "bestOptionId": "0696608f13b642dc",
+      "explanation": "Bentuk baku yang digunakan adalah tim, menganalisis, dan rekomendasi.",
+      "fingerprint": "d3b009be05a58c21aaff760b5f18b5d1a789fc2faa04aed38292ae5be1646ca6"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-27",
+      "section": "TWK",
+      "topic": "Bahasa Indonesia",
+      "difficulty": "mixed",
+      "prompt": "Bacalah: 'Pusat baca memperpanjang jam buka pada akhir pekan. Kebijakan itu diambil setelah survei menunjukkan banyak warga hanya memiliki waktu luang pada Sabtu dan Minggu.' Gagasan utama paragraf ialah ...",
+      "options": [
+        {
+          "id": "696d3b3d27a9e5f9",
+          "text": "Kewajiban warga datang setiap Sabtu",
+          "score": 0
+        },
+        {
+          "id": "0f8565f031b34bda",
+          "text": "Cara membuat survei yang tepat",
+          "score": 0
+        },
+        {
+          "id": "b2b72c7e410e492e",
+          "text": "Pusat baca akan ditutup pada hari kerja",
+          "score": 0
+        },
+        {
+          "id": "8861d94491f1b49f",
+          "text": "Penyesuaian jam buka pusat baca berdasarkan kebutuhan warga",
+          "score": 5
+        },
+        {
+          "id": "fec977207a6c2ba6",
+          "text": "Seluruh warga hanya membaca pada akhir pekan",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "8861d94491f1b49f",
+      "explanation": "Kalimat pertama menyampaikan inti, kalimat kedua menjelaskan alasan.",
+      "fingerprint": "4ca5533a245efb40aa19f6b245d6b30a636c6e56ba767036f1e0cc74b58c4356"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-28",
+      "section": "TWK",
+      "topic": "Bahasa Indonesia",
+      "difficulty": "mixed",
+      "prompt": "Pilih kalimat yang tepat untuk menyatakan hubungan sebab-akibat.",
+      "options": [
+        {
+          "id": "55b25aaa354613e3",
+          "text": "Karena jaringan terganggu dan maka layanan ditunda.",
+          "score": 0
+        },
+        {
+          "id": "0cf6a3c518a13eff",
+          "text": "Karena jaringan terganggu, layanan daring untuk sementara ditunda.",
+          "score": 5
+        },
+        {
+          "id": "caf9af4c750ff5ce",
+          "text": "Jaringan terganggu, tetapi oleh karena itu layanan ditunda.",
+          "score": 0
+        },
+        {
+          "id": "cadbaab47328e5c6",
+          "text": "Meskipun jaringan terganggu, sehingga layanan ditunda.",
+          "score": 0
+        },
+        {
+          "id": "93169bf773b357de",
+          "text": "Layanan ditunda, sedangkan akibat jaringan terganggu.",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "0cf6a3c518a13eff",
+      "explanation": "Konjungsi karena memperkenalkan sebab dan induk kalimat menyatakan akibat.",
+      "fingerprint": "461f71937fa3f43fae3278cdd6b7f6d7f9ce1f44f6ab4e37201436f15e226897"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-29",
+      "section": "TWK",
+      "topic": "Bahasa Indonesia",
+      "difficulty": "mixed",
+      "prompt": "Bacalah: 'Sebagian pengunjung menilai petunjuk antrean kurang jelas. Pengelola lalu memasang papan informasi di beberapa titik.' Simpulan yang didukung bacaan adalah ...",
+      "options": [
+        {
+          "id": "7599b52edcf71943",
+          "text": "Semua pengunjung tidak puas",
+          "score": 0
+        },
+        {
+          "id": "44039a2eea8017bb",
+          "text": "Antrean disebabkan kurangnya pegawai",
+          "score": 0
+        },
+        {
+          "id": "2d84129154db779b",
+          "text": "Pengelola berupaya mengatasi masalah petunjuk antrean",
+          "score": 5
+        },
+        {
+          "id": "5a18c5dc68fae4fa",
+          "text": "Pengelola menolak masukan pengunjung",
+          "score": 0
+        },
+        {
+          "id": "cfaf9dbdb9c8014f",
+          "text": "Papan baru pasti menghapus seluruh antrean",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "2d84129154db779b",
+      "explanation": "Bacaan hanya mendukung tindakan perbaikan, bukan menjamin hasil atau penyebab tambahan.",
+      "fingerprint": "b4e1354153a403c0d1d4941dbf2127a1fa9c2dc5a63cfa4e05e1de91926f26e5"
+    },
+    {
+      "id": "SKD-20261225-001-TWK-30",
+      "section": "TWK",
+      "topic": "Bahasa Indonesia",
+      "difficulty": "mixed",
+      "prompt": "Manakah penulisan kata depan dan imbuhan yang tepat?",
+      "options": [
+        {
+          "id": "3cab693cc0ae3546",
+          "text": "Dokumen di-simpan di-lemari.",
+          "score": 0
+        },
+        {
+          "id": "cba83b8cef771c0b",
+          "text": "Dokumen di simpan di lemari.",
+          "score": 0
+        },
+        {
+          "id": "225fe7e564f7ea9c",
+          "text": "Dokumen disimpan di lemari.",
+          "score": 5
+        },
+        {
+          "id": "f2f0d6bc80cbc00c",
+          "text": "Dokumen di simpan dilemari.",
+          "score": 0
+        },
+        {
+          "id": "b0666c90227952d8",
+          "text": "Dokumen disimpan dilemari.",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "225fe7e564f7ea9c",
+      "explanation": "Awalan di- pada disimpan dirangkai, kata depan di pada tempat dipisah.",
+      "fingerprint": "d046d729edad117f520c6445cfdbe3bb374b3a601006d73f56d58d159c42e2c7"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-01",
+      "section": "TIU",
+      "topic": "Silogisme",
+      "difficulty": "mixed",
+      "prompt": "Semua arsip digital memiliki kode. Sebagian dokumen rapat merupakan arsip digital. Kesimpulan yang pasti benar adalah ...",
+      "options": [
+        {
+          "id": "bdeaeeb51a6cea8c",
+          "text": "Sebagian arsip digital tidak memiliki kode.",
+          "score": 0
+        },
+        {
+          "id": "2e804fa22ac37ffc",
+          "text": "Tidak ada dokumen rapat berkode.",
+          "score": 0
+        },
+        {
+          "id": "4043ff8b60253c35",
+          "text": "Sebagian dokumen rapat memiliki kode.",
+          "score": 5
+        },
+        {
+          "id": "87ff45bf8f8c13e5",
+          "text": "Semua dokumen rapat memiliki kode.",
+          "score": 0
+        },
+        {
+          "id": "092f23ca6ef33475",
+          "text": "Semua dokumen berkode adalah arsip digital.",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "4043ff8b60253c35",
+      "explanation": "Bagian dokumen rapat yang merupakan arsip digital pasti memiliki kode.",
+      "fingerprint": "930dbfe8dfa8ca54a20ab909eb25ccade6017274a0bf70e9130192fd8fdef434"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-02",
+      "section": "TIU",
+      "topic": "Silogisme",
+      "difficulty": "mixed",
+      "prompt": "Tidak ada petugas piket yang sedang cuti. Semua anggota regu A adalah petugas piket. Kesimpulan pasti ...",
+      "options": [
+        {
+          "id": "56de81a888a305d7",
+          "text": "Tidak ada petugas piket di regu A.",
+          "score": 0
+        },
+        {
+          "id": "63f02beb8595a9b1",
+          "text": "Tidak ada anggota regu A yang sedang cuti.",
+          "score": 5
+        },
+        {
+          "id": "777cd81478cc9fc4",
+          "text": "Sebagian regu A sedang cuti.",
+          "score": 0
+        },
+        {
+          "id": "08f9ded17e29618d",
+          "text": "Semua orang yang tidak cuti adalah regu A.",
+          "score": 0
+        },
+        {
+          "id": "a993b985f5c28685",
+          "text": "Semua yang cuti adalah regu A.",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "63f02beb8595a9b1",
+      "explanation": "Regu A termasuk petugas piket, sedangkan petugas piket tidak cuti.",
+      "fingerprint": "19777006d7f8a0e8b13b9db43cfbae72228e27f6563cfb739df774ab10c8d3e7"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-03",
+      "section": "TIU",
+      "topic": "Silogisme",
+      "difficulty": "mixed",
+      "prompt": "Semua peserta bersertifikat mengikuti pelatihan. Tidak semua peserta pelatihan mengikuti ujian praktik. Apa yang pasti benar?",
+      "options": [
+        {
+          "id": "f88913f3b7ac8acd",
+          "text": "Peserta pelatihan pasti bersertifikat.",
+          "score": 0
+        },
+        {
+          "id": "6101e6e6b25c3cf9",
+          "text": "Peserta bersertifikat pasti mengikuti ujian praktik.",
+          "score": 0
+        },
+        {
+          "id": "ba70b42274432b65",
+          "text": "Tidak ada peserta bersertifikat yang mengikuti ujian praktik.",
+          "score": 0
+        },
+        {
+          "id": "ffc8f48ed6db18c0",
+          "text": "Setiap peserta bersertifikat mengikuti pelatihan.",
+          "score": 5
+        },
+        {
+          "id": "5330e4827895652e",
+          "text": "Semua peserta pelatihan mengikuti ujian praktik.",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "ffc8f48ed6db18c0",
+      "explanation": "Premis kedua tidak menetapkan status ujian kelompok bersertifikat; hanya implikasi pertama pasti.",
+      "fingerprint": "3c01f0a7f5b3886afc401e24226cdb5d2407112be814991a311fec3abfa1f83a"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-04",
+      "section": "TIU",
+      "topic": "Penalaran induktif",
+      "difficulty": "mixed",
+      "prompt": "Pada tiga uji dengan kondisi sama, tanaman P yang mendapat cahaya lebih lama tumbuh 4, 5, dan 6 cm; tanaman Q dengan cahaya lebih singkat tumbuh 2, 3, dan 3 cm. Dugaan paling didukung data adalah ...",
+      "options": [
+        {
+          "id": "b733f12f6b796821",
+          "text": "Semua tanaman selalu tumbuh 6 cm.",
+          "score": 0
+        },
+        {
+          "id": "fc619babc83518d2",
+          "text": "Cahaya singkat membuat tanaman mati.",
+          "score": 0
+        },
+        {
+          "id": "2b8e44be25c83458",
+          "text": "Cahaya tidak pernah berpengaruh pada tanaman.",
+          "score": 0
+        },
+        {
+          "id": "c437f345073e96c1",
+          "text": "Durasi cahaya yang lebih lama berkaitan dengan pertumbuhan lebih tinggi dalam uji tersebut.",
+          "score": 5
+        },
+        {
+          "id": "4f4566e6c807b0ab",
+          "text": "Tanaman P pasti lebih tinggi dalam setiap kondisi.",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "c437f345073e96c1",
+      "explanation": "Data menunjukkan kecenderungan pada uji, bukan hukum universal.",
+      "fingerprint": "9fa9a1cc3d13e270e641944f65c9897a985e037db3d593258574125d5e46b0e4"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-05",
+      "section": "TIU",
+      "topic": "Penalaran induktif",
+      "difficulty": "mixed",
+      "prompt": "Dalam empat pekan, hari dengan jumlah loket aktif lebih banyak cenderung memiliki waktu tunggu lebih singkat. Inferensi yang paling hati-hati ialah ...",
+      "options": [
+        {
+          "id": "8328617a257e9c24",
+          "text": "Penambahan loket aktif mungkin berkaitan dengan pengurangan waktu tunggu.",
+          "score": 5
+        },
+        {
+          "id": "5dc4736bdc78806f",
+          "text": "Loket adalah satu-satunya faktor waktu tunggu.",
+          "score": 0
+        },
+        {
+          "id": "3c986855e41b39e9",
+          "text": "Semua hari memiliki jumlah pengunjung sama.",
+          "score": 0
+        },
+        {
+          "id": "4b2ba37214cc56b7",
+          "text": "Jumlah loket tidak berkaitan dengan waktu tunggu.",
+          "score": 0
+        },
+        {
+          "id": "00fffbaf0b9b6c11",
+          "text": "Waktu tunggu akan selalu nol jika loket ditambah.",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "8328617a257e9c24",
+      "explanation": "Pola mendukung hubungan, tetapi tidak membuktikan kausalitas tunggal.",
+      "fingerprint": "b2737e7833474fd72f64a55756aa0b20f540ff41bc665551040bef31aec77f3f"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-06",
+      "section": "TIU",
+      "topic": "Penalaran induktif",
+      "difficulty": "mixed",
+      "prompt": "Empat sampel air dari satu hulu sungai menunjukkan tingkat kekeruhan meningkat setelah hujan deras. Prediksi yang paling masuk akal untuk hujan deras berikutnya adalah ...",
+      "options": [
+        {
+          "id": "4533220aae3e80b0",
+          "text": "Kekeruhan kemungkinan meningkat jika kondisi lain serupa.",
+          "score": 5
+        },
+        {
+          "id": "57000b5cbe106770",
+          "text": "Kekeruhan pasti meningkat di semua sungai.",
+          "score": 0
+        },
+        {
+          "id": "7584aa7c41286d9d",
+          "text": "Tidak ada perubahan yang mungkin terjadi.",
+          "score": 0
+        },
+        {
+          "id": "8b9500f6b6bbb723",
+          "text": "Hujan pasti mengubah warna semua air menjadi merah.",
+          "score": 0
+        },
+        {
+          "id": "ae4aa0167cab2f58",
+          "text": "Kekeruhan akan selalu menurun.",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "4533220aae3e80b0",
+      "explanation": "Generalisasi induktif bersifat probabilistik dan dibatasi kondisi pengamatan.",
+      "fingerprint": "cc413cb043cbe90fd3ecd704225bce57d637c0b8cc3b120bf49871825b5e5d4d"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-07",
+      "section": "TIU",
+      "topic": "Analitis",
+      "difficulty": "mixed",
+      "prompt": "Empat berkas P, Q, R, S diperiksa berurutan. P sebelum R; S setelah R; Q sebelum P. Berkas yang diperiksa ketiga adalah ...",
+      "options": [
+        {
+          "id": "9f64e27633c4bf37",
+          "text": "R",
+          "score": 5
+        },
+        {
+          "id": "a43100cc9dcc47b8",
+          "text": "Q",
+          "score": 0
+        },
+        {
+          "id": "dc9ff15b7cc5df56",
+          "text": "P",
+          "score": 0
+        },
+        {
+          "id": "52fc8f2a25f05637",
+          "text": "Tidak dapat ditentukan",
+          "score": 0
+        },
+        {
+          "id": "0d08a3b50e7e4c57",
+          "text": "S",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "9f64e27633c4bf37",
+      "explanation": "Urutan yang memenuhi seluruh syarat adalah Q, P, R, S.",
+      "fingerprint": "e78c77074828ea4a983e7d8cfe606e7b37583f9599cf25a145d8e9c3d12d52cc"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-08",
+      "section": "TIU",
+      "topic": "Analitis",
+      "difficulty": "mixed",
+      "prompt": "Dina, Eko, Fani, Gita duduk berjajar. Dina di ujung kiri. Fani tepat di kanan Eko. Gita di kanan Fani. Siapa duduk kedua?",
+      "options": [
+        {
+          "id": "ef1b4ea71c0b6631",
+          "text": "Eko",
+          "score": 5
+        },
+        {
+          "id": "6d2a056578bbd090",
+          "text": "Dina",
+          "score": 0
+        },
+        {
+          "id": "7a22ac258a1c4dab",
+          "text": "Fani",
+          "score": 0
+        },
+        {
+          "id": "a83f7e2fb41da9e2",
+          "text": "Gita",
+          "score": 0
+        },
+        {
+          "id": "6573980815548371",
+          "text": "Tidak dapat ditentukan",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "ef1b4ea71c0b6631",
+      "explanation": "Susunan tunggal adalah Dina, Eko, Fani, Gita.",
+      "fingerprint": "8781c3c7f8722b8df4c6b511beaeefbac89c9fba65c9926e2359a4b130c1acc2"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-09",
+      "section": "TIU",
+      "topic": "Analitis",
+      "difficulty": "mixed",
+      "prompt": "Tiga kegiatan A, B, C dijadwalkan Senin sampai Rabu, masing-masing satu per hari. C tidak pada Rabu; B setelah A; A tidak pada Senin. Kapan B?",
+      "options": [
+        {
+          "id": "2c8a975fd939c7e1",
+          "text": "Tidak dapat ditentukan",
+          "score": 0
+        },
+        {
+          "id": "9d3b323bcd4ba39e",
+          "text": "Senin",
+          "score": 0
+        },
+        {
+          "id": "213b73c593b6cdcd",
+          "text": "Rabu",
+          "score": 5
+        },
+        {
+          "id": "64f2d26601862137",
+          "text": "Senin atau Selasa",
+          "score": 0
+        },
+        {
+          "id": "5bfc555d3e533e96",
+          "text": "Selasa",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "213b73c593b6cdcd",
+      "explanation": "A harus Selasa agar B sesudahnya; B Rabu dan C Senin.",
+      "fingerprint": "9143b55490e5d3df105a75ad33a6cd7a97de013a78aae90fe4b9ee564a21cba6"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-10",
+      "section": "TIU",
+      "topic": "Analitis",
+      "difficulty": "mixed",
+      "prompt": "Lima kotak diberi label K, L, M, N, O. K lebih berat dari L; M lebih berat dari K; N lebih ringan dari L; O lebih berat dari M. Yang paling ringan adalah ...",
+      "options": [
+        {
+          "id": "b6ebb8661d727ea6",
+          "text": "L",
+          "score": 0
+        },
+        {
+          "id": "6370e939103721d4",
+          "text": "O",
+          "score": 0
+        },
+        {
+          "id": "787ddc4edde7c0e1",
+          "text": "M",
+          "score": 0
+        },
+        {
+          "id": "2b6ec73b8172aa26",
+          "text": "K",
+          "score": 0
+        },
+        {
+          "id": "dfb1e1fbaca570d2",
+          "text": "N",
+          "score": 5
+        }
+      ],
+      "bestOptionId": "dfb1e1fbaca570d2",
+      "explanation": "Urutan berat menurun O, M, K, L, N.",
+      "fingerprint": "93445d4cc63ffcbf95d70529eacc98086bd94f5b12e172468bc90e50680e53e0"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-11",
+      "section": "TIU",
+      "topic": "Berhitung",
+      "difficulty": "mixed",
+      "prompt": "Hasil 3/4 + 5/6 - 1/3 adalah ...",
+      "options": [
+        {
+          "id": "8abec740cd315b4d",
+          "text": "7/6",
+          "score": 0
+        },
+        {
+          "id": "fdc79ae7c7adca92",
+          "text": "11/12",
+          "score": 0
+        },
+        {
+          "id": "2f0e5d6d02e87f81",
+          "text": "5/4",
+          "score": 5
+        },
+        {
+          "id": "f6e1b336f6fbf48f",
+          "text": "4/3",
+          "score": 0
+        },
+        {
+          "id": "179d18237fcd5ef0",
+          "text": "3/2",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "2f0e5d6d02e87f81",
+      "explanation": "Samakan penyebut 12: 9/12 + 10/12 - 4/12 = 15/12 = 5/4.",
+      "fingerprint": "67ef5a5b98528b5023a05971c57a7b666b5be0ab1fa1251c044ee0abb75dc1f8"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-12",
+      "section": "TIU",
+      "topic": "Berhitung",
+      "difficulty": "mixed",
+      "prompt": "Nilai 18% dari 250 ditambah 12% dari 150 adalah ...",
+      "options": [
+        {
+          "id": "6ea0b9ce37cd0ff4",
+          "text": "63",
+          "score": 5
+        },
+        {
+          "id": "ea5a7815797013d3",
+          "text": "54",
+          "score": 0
+        },
+        {
+          "id": "a6fddebd85759730",
+          "text": "68",
+          "score": 0
+        },
+        {
+          "id": "da75d0871251fdb1",
+          "text": "57",
+          "score": 0
+        },
+        {
+          "id": "5ddb49553e1405f8",
+          "text": "72",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "6ea0b9ce37cd0ff4",
+      "explanation": "0,18 × 250 = 45 dan 0,12 × 150 = 18; jumlah 63.",
+      "fingerprint": "695dc37e9b0cb8aec3c84d6e614b0b96b304404699d5054d489cbd520b2dc590"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-13",
+      "section": "TIU",
+      "topic": "Berhitung",
+      "difficulty": "mixed",
+      "prompt": "Jika 4x - 7 = 2x + 15, nilai 3x adalah ...",
+      "options": [
+        {
+          "id": "97ba35eeb83876f9",
+          "text": "30",
+          "score": 0
+        },
+        {
+          "id": "d9d214430c6bed73",
+          "text": "33",
+          "score": 5
+        },
+        {
+          "id": "e3b929c228120914",
+          "text": "36",
+          "score": 0
+        },
+        {
+          "id": "3258c9697707f8a8",
+          "text": "22",
+          "score": 0
+        },
+        {
+          "id": "95fa71cff409ca42",
+          "text": "11",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "d9d214430c6bed73",
+      "explanation": "2x = 22 sehingga x = 11 dan 3x = 33.",
+      "fingerprint": "5c9a915cfee51d0901097e70644240d0164ac5fd1692589591928ae445286904"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-14",
+      "section": "TIU",
+      "topic": "Berhitung",
+      "difficulty": "mixed",
+      "prompt": "Nilai (2³ × 3²) ÷ 6 + √81 adalah ...",
+      "options": [
+        {
+          "id": "e939dc0aa6ce843c",
+          "text": "21",
+          "score": 5
+        },
+        {
+          "id": "9cb615f05f1b3c25",
+          "text": "12",
+          "score": 0
+        },
+        {
+          "id": "8e47274991ff4f4e",
+          "text": "23",
+          "score": 0
+        },
+        {
+          "id": "7c881ac3ab8f69d4",
+          "text": "27",
+          "score": 0
+        },
+        {
+          "id": "39477bff3a141973",
+          "text": "18",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "e939dc0aa6ce843c",
+      "explanation": "8 × 9 ÷ 6 = 12; akar 81 = 9; total 21.",
+      "fingerprint": "8f11ae895ee74f9ababeddfc5ab63f303fcf5bd4a8962f0bd4a1914068993021"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-15",
+      "section": "TIU",
+      "topic": "Deret angka",
+      "difficulty": "mixed",
+      "prompt": "4, 9, 17, 28, 42, ...",
+      "options": [
+        {
+          "id": "138a28cfa8b924c1",
+          "text": "56",
+          "score": 0
+        },
+        {
+          "id": "8801aecbf151d526",
+          "text": "57",
+          "score": 0
+        },
+        {
+          "id": "de39af06264cd07e",
+          "text": "58",
+          "score": 0
+        },
+        {
+          "id": "24ca1e32a33c191b",
+          "text": "61",
+          "score": 0
+        },
+        {
+          "id": "bbe4c40ef4f3d65f",
+          "text": "59",
+          "score": 5
+        }
+      ],
+      "bestOptionId": "bbe4c40ef4f3d65f",
+      "explanation": "Selisih 5, 8, 11, 14, berikutnya 17; 42 + 17 = 59.",
+      "fingerprint": "b2a559f4f32b6ffb89ab8c2342d22c066f45c9da3dc7ac63115af30b5f630757"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-16",
+      "section": "TIU",
+      "topic": "Deret angka",
+      "difficulty": "mixed",
+      "prompt": "96, 48, 52, 26, 30, 15, ...",
+      "options": [
+        {
+          "id": "346234632f837495",
+          "text": "17",
+          "score": 0
+        },
+        {
+          "id": "ee85c3adff1a5c4e",
+          "text": "7,5",
+          "score": 0
+        },
+        {
+          "id": "1e0a93c4bcb049ab",
+          "text": "18",
+          "score": 0
+        },
+        {
+          "id": "948d4c00985b89ff",
+          "text": "21",
+          "score": 0
+        },
+        {
+          "id": "e71fac40e1f101c7",
+          "text": "19",
+          "score": 5
+        }
+      ],
+      "bestOptionId": "e71fac40e1f101c7",
+      "explanation": "Pola bergantian dibagi 2 dan ditambah 4; 15 + 4 = 19.",
+      "fingerprint": "539874f2ca3dbb1b605ca1daedc65b21f7457bb4d300ab52790d88095ce0b7cf"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-17",
+      "section": "TIU",
+      "topic": "Deret angka",
+      "difficulty": "mixed",
+      "prompt": "3, 6, 12, 21, 33, ...",
+      "options": [
+        {
+          "id": "637d1fcb1cb9cca1",
+          "text": "49",
+          "score": 0
+        },
+        {
+          "id": "0db9ae506f000644",
+          "text": "46",
+          "score": 0
+        },
+        {
+          "id": "39714e5fdc431004",
+          "text": "45",
+          "score": 0
+        },
+        {
+          "id": "112ab9f5cc73046e",
+          "text": "51",
+          "score": 0
+        },
+        {
+          "id": "d51101f153e768ae",
+          "text": "48",
+          "score": 5
+        }
+      ],
+      "bestOptionId": "d51101f153e768ae",
+      "explanation": "Selisih berturut-turut 3, 6, 9, 12, berikutnya 15; 33 + 15 = 48.",
+      "fingerprint": "13278c9b268f4facc49686e4a8974370aeb11c8cbe804a03f9b271d46ad27485"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-18",
+      "section": "TIU",
+      "topic": "Deret angka",
+      "difficulty": "mixed",
+      "prompt": "2, 11, 5, 14, 8, 17, ...",
+      "options": [
+        {
+          "id": "0b16c4a99e543715",
+          "text": "10",
+          "score": 0
+        },
+        {
+          "id": "f83276398a3efd02",
+          "text": "20",
+          "score": 0
+        },
+        {
+          "id": "96e1aecaac4dba8b",
+          "text": "11",
+          "score": 5
+        },
+        {
+          "id": "5848dc9f4fe5f802",
+          "text": "14",
+          "score": 0
+        },
+        {
+          "id": "c02ff9f5161602b4",
+          "text": "12",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "96e1aecaac4dba8b",
+      "explanation": "Dua deret berselang: 2,5,8,11 dan 11,14,17; suku ke-7 adalah 11.",
+      "fingerprint": "026b784d6a7193eeeae9eea565059d3c1a8171002a2561daab927a9cb7c6929d"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-19",
+      "section": "TIU",
+      "topic": "Perbandingan kuantitatif",
+      "difficulty": "mixed",
+      "prompt": "P = 15% dari 360; Q = 3/5 dari 85. Hubungan P dan Q adalah ...",
+      "options": [
+        {
+          "id": "af62b4d3e354d4ad",
+          "text": "P = 2Q",
+          "score": 0
+        },
+        {
+          "id": "b5d8e7fe6376646a",
+          "text": "P = Q",
+          "score": 0
+        },
+        {
+          "id": "33a096f11d9ad909",
+          "text": "P < Q",
+          "score": 0
+        },
+        {
+          "id": "41f6104515c45d59",
+          "text": "Tidak dapat ditentukan",
+          "score": 0
+        },
+        {
+          "id": "213abb7296f95b27",
+          "text": "P > Q",
+          "score": 5
+        }
+      ],
+      "bestOptionId": "213abb7296f95b27",
+      "explanation": "P = 54 sedangkan Q = 51.",
+      "fingerprint": "605570787d6c7298293a6b9b49189c837dd6b674b34222578753b4a1e3043f31"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-20",
+      "section": "TIU",
+      "topic": "Perbandingan kuantitatif",
+      "difficulty": "mixed",
+      "prompt": "Jika x positif dan x² = 49, P = 2x + 1 dan Q = 15. Hubungan yang tepat ...",
+      "options": [
+        {
+          "id": "c3031d63db8b4b81",
+          "text": "P = 3Q",
+          "score": 0
+        },
+        {
+          "id": "e2285c24ed790720",
+          "text": "P < Q",
+          "score": 0
+        },
+        {
+          "id": "2e27ea5c33a56aea",
+          "text": "P = Q",
+          "score": 5
+        },
+        {
+          "id": "8ca218a5e6ffd52d",
+          "text": "P > Q",
+          "score": 0
+        },
+        {
+          "id": "5c99df7bbad1c646",
+          "text": "Tidak dapat ditentukan",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "2e27ea5c33a56aea",
+      "explanation": "x = 7 karena positif, sehingga P = 15 = Q.",
+      "fingerprint": "3225fe2a231644d20f15f0be797e91cf9c27c2504852c7e847b934985675bde8"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-21",
+      "section": "TIU",
+      "topic": "Perbandingan kuantitatif",
+      "difficulty": "mixed",
+      "prompt": "P adalah luas persegi panjang 12 cm × 7 cm; Q luas persegi sisi 9 cm. Hubungan P dan Q ...",
+      "options": [
+        {
+          "id": "9bcc896221b9dd3d",
+          "text": "P < Q",
+          "score": 0
+        },
+        {
+          "id": "b27e67df511bc582",
+          "text": "P > Q",
+          "score": 5
+        },
+        {
+          "id": "1cc141a98d40bd49",
+          "text": "P = Q",
+          "score": 0
+        },
+        {
+          "id": "8d85de7b849bc982",
+          "text": "P = 2Q",
+          "score": 0
+        },
+        {
+          "id": "ca89a4f46a622ec6",
+          "text": "Tidak dapat ditentukan",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "b27e67df511bc582",
+      "explanation": "Luas P = 84 cm², Q = 81 cm².",
+      "fingerprint": "3f024b1b1b3d589bbe3401b8eced029462bc4be705fff2dc85818bf1379121d4"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-22",
+      "section": "TIU",
+      "topic": "Perbandingan kuantitatif",
+      "difficulty": "mixed",
+      "prompt": "P = 5/8 dari 112 dan Q = 7/10 dari 110. Hubungan P dan Q ...",
+      "options": [
+        {
+          "id": "92dc9c19544ccfa6",
+          "text": "P > Q",
+          "score": 0
+        },
+        {
+          "id": "27efd3750bd46494",
+          "text": "P = 2Q",
+          "score": 0
+        },
+        {
+          "id": "68f27e3885afe16c",
+          "text": "P < Q",
+          "score": 5
+        },
+        {
+          "id": "389715bdb1eeeb0a",
+          "text": "Tidak dapat ditentukan",
+          "score": 0
+        },
+        {
+          "id": "e14dfd2927380608",
+          "text": "P = Q",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "68f27e3885afe16c",
+      "explanation": "P = 70 dan Q = 77.",
+      "fingerprint": "63aa8f0a0a896dcc4a9c41af12fb98f5cf2b0244b18bfb12ce55279e5fa72bdc"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-23",
+      "section": "TIU",
+      "topic": "Soal cerita",
+      "difficulty": "mixed",
+      "prompt": "Harga barang Rp320.000 mendapat diskon 15%, lalu potongan tambahan 10% dari harga sesudah diskon pertama. Harga akhirnya ...",
+      "options": [
+        {
+          "id": "cfd1f4d17a634393",
+          "text": "Rp240.000",
+          "score": 0
+        },
+        {
+          "id": "b181dbba6f311889",
+          "text": "Rp244.800",
+          "score": 5
+        },
+        {
+          "id": "ccbfdd9b6acc0c09",
+          "text": "Rp248.000",
+          "score": 0
+        },
+        {
+          "id": "c39b78bf0e3f0220",
+          "text": "Rp252.000",
+          "score": 0
+        },
+        {
+          "id": "befb5004bcff99b6",
+          "text": "Rp272.000",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "b181dbba6f311889",
+      "explanation": "320.000 × 0,85 × 0,90 = 244.800.",
+      "fingerprint": "1b85311f792e433520de59ffd206d7aceb6ea86ee2a6e9265d501d87fa5f2da2"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-24",
+      "section": "TIU",
+      "topic": "Soal cerita",
+      "difficulty": "mixed",
+      "prompt": "Enam petugas menyelesaikan 180 berkas dalam 5 jam dengan laju sama. Berapa berkas diselesaikan 4 petugas dalam 6 jam?",
+      "options": [
+        {
+          "id": "98500eae8d1eb5a4",
+          "text": "150",
+          "score": 0
+        },
+        {
+          "id": "0cdf7864bced80e1",
+          "text": "180",
+          "score": 0
+        },
+        {
+          "id": "c4e74b44a0688b8a",
+          "text": "160",
+          "score": 0
+        },
+        {
+          "id": "04d18a2970aeb2a4",
+          "text": "120",
+          "score": 0
+        },
+        {
+          "id": "c2c6e0d4efc2b85f",
+          "text": "144",
+          "score": 5
+        }
+      ],
+      "bestOptionId": "c2c6e0d4efc2b85f",
+      "explanation": "Laju 180 ÷ (6 × 5) = 6 berkas per petugas per jam; 4 × 6 × 6 = 144.",
+      "fingerprint": "a1b481dedb7e418d2c6bb57f7b9338db514df9bcb92de4514893cd6a054a89af"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-25",
+      "section": "TIU",
+      "topic": "Soal cerita",
+      "difficulty": "mixed",
+      "prompt": "Sebuah bus menempuh 120 km pada 60 km/jam dan 80 km pada 40 km/jam tanpa berhenti. Kecepatan rata-rata ...",
+      "options": [
+        {
+          "id": "d98b6a1bf5b505e9",
+          "text": "48 km/jam",
+          "score": 0
+        },
+        {
+          "id": "9e8a9fd4e22917c4",
+          "text": "50 km/jam",
+          "score": 5
+        },
+        {
+          "id": "21e087cc6d5241a9",
+          "text": "45 km/jam",
+          "score": 0
+        },
+        {
+          "id": "528a5d1e07d8fc3b",
+          "text": "55 km/jam",
+          "score": 0
+        },
+        {
+          "id": "6b35177e344b7bb6",
+          "text": "52 km/jam",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "9e8a9fd4e22917c4",
+      "explanation": "Waktu total 2 + 2 = 4 jam, jarak 200 km, rata-rata 50 km/jam.",
+      "fingerprint": "e1422002b0a84b546f10dec7eb1cb26e99dc46ded3498769799cdce0f4b4a6bd"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-26",
+      "section": "TIU",
+      "topic": "Soal cerita",
+      "difficulty": "mixed",
+      "prompt": "Jumlah siswa kelas A dan B adalah 72. Perbandingannya 5:4. Jika 4 siswa berpindah dari A ke B, jumlah siswa A menjadi ...",
+      "options": [
+        {
+          "id": "bfeaae6425f42430",
+          "text": "44",
+          "score": 0
+        },
+        {
+          "id": "d40ccc5839f009a2",
+          "text": "36",
+          "score": 5
+        },
+        {
+          "id": "3d50080d4455371d",
+          "text": "35",
+          "score": 0
+        },
+        {
+          "id": "f6100018d27eeb38",
+          "text": "32",
+          "score": 0
+        },
+        {
+          "id": "7350591107e14c93",
+          "text": "40",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "d40ccc5839f009a2",
+      "explanation": "Awalnya A = 5/9 × 72 = 40; sesudah pindah 4, A = 36.",
+      "fingerprint": "615f1cca2e78408074b996dcda7e3071dbac0f5cf0e768bd92dad877b412da97"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-27",
+      "section": "TIU",
+      "topic": "Soal cerita",
+      "difficulty": "mixed",
+      "prompt": "Tangki berisi 90 liter, kemudian dikuras 2/5 dari isinya dan ditambah 18 liter. Volume akhir ...",
+      "options": [
+        {
+          "id": "e50e0eaa5a20a1a3",
+          "text": "72 liter",
+          "score": 5
+        },
+        {
+          "id": "52c136b420642f1a",
+          "text": "78 liter",
+          "score": 0
+        },
+        {
+          "id": "558f2539b4ce3bf1",
+          "text": "66 liter",
+          "score": 0
+        },
+        {
+          "id": "90729f28d90aa0fd",
+          "text": "54 liter",
+          "score": 0
+        },
+        {
+          "id": "881a45ef27eaf6ae",
+          "text": "60 liter",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "e50e0eaa5a20a1a3",
+      "explanation": "90 - 36 + 18 = 72 liter.",
+      "fingerprint": "820050cdf81a4c699aa4d6af22d1b179287bf452dffb435006610ec1702642f1"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-28",
+      "section": "TIU",
+      "topic": "Figural serial",
+      "difficulty": "mixed",
+      "prompt": "Perhatikan urutan gambar panah: ↑ → ↓ ← ↑ ... Bentuk selanjutnya adalah ...",
+      "options": [
+        {
+          "id": "45b22d8b7746d88b",
+          "text": "↓",
+          "score": 0
+        },
+        {
+          "id": "53459419e8401753",
+          "text": "←",
+          "score": 0
+        },
+        {
+          "id": "0233791a7a14bbbe",
+          "text": "↑",
+          "score": 0
+        },
+        {
+          "id": "d6ddfd5971d5b9ad",
+          "text": "↗",
+          "score": 0
+        },
+        {
+          "id": "d8a76d0973266c25",
+          "text": "→",
+          "score": 5
+        }
+      ],
+      "bestOptionId": "d8a76d0973266c25",
+      "explanation": "Setiap panah berotasi 90 derajat searah jarum jam.",
+      "display": "monospace",
+      "fingerprint": "a838e3f5ae558094e3a5e9ce3c68e3793b2dfb189ecb763908a705f0a2a16bc6"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-29",
+      "section": "TIU",
+      "topic": "Figural serial",
+      "difficulty": "mixed",
+      "prompt": "Urutan pola: ●○○ → ○●○ → ○○● → ●○○ → ?",
+      "options": [
+        {
+          "id": "f32045d5cd1c7fc4",
+          "text": "●○○",
+          "score": 0
+        },
+        {
+          "id": "2932fc0339c32507",
+          "text": "○○●",
+          "score": 0
+        },
+        {
+          "id": "118ace740700a69e",
+          "text": "○●●",
+          "score": 0
+        },
+        {
+          "id": "63a1a4c5bb359096",
+          "text": "○●○",
+          "score": 5
+        },
+        {
+          "id": "f56e28fd52bf1953",
+          "text": "●●○",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "63a1a4c5bb359096",
+      "explanation": "Titik hitam berpindah satu posisi ke kanan dan kembali ke kiri setelah posisi ketiga.",
+      "display": "monospace",
+      "fingerprint": "a36c0379077a48ab245e9bd42366a5488219b9f5f58e32e9a40c87fcf78dbf14"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-30",
+      "section": "TIU",
+      "topic": "Figural serial",
+      "difficulty": "mixed",
+      "prompt": "Perhatikan: △ · △△ · △△△ · △△△△ · ?",
+      "options": [
+        {
+          "id": "639c0c903e713352",
+          "text": "△△△△△△",
+          "score": 0
+        },
+        {
+          "id": "0125870115475c74",
+          "text": "△△△△",
+          "score": 0
+        },
+        {
+          "id": "303fab42f54b622b",
+          "text": "△△△",
+          "score": 0
+        },
+        {
+          "id": "9a959c8519965a40",
+          "text": "△△△△△",
+          "score": 5
+        },
+        {
+          "id": "06f6aeb4479fb06d",
+          "text": "□□□□□",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "9a959c8519965a40",
+      "explanation": "Jumlah segitiga bertambah satu setiap langkah.",
+      "display": "monospace",
+      "fingerprint": "6bdc688a9bddb4b5c922863d2cffc021b02670747cbc26dad4749c558595217b"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-31",
+      "section": "TIU",
+      "topic": "Figural analogi",
+      "difficulty": "mixed",
+      "prompt": "Hubungan ↑ : ↓ sepadan dengan → : ...",
+      "options": [
+        {
+          "id": "564ebf5c994a5b7c",
+          "text": "→",
+          "score": 0
+        },
+        {
+          "id": "631a4d2cce1b5d4d",
+          "text": "↓",
+          "score": 0
+        },
+        {
+          "id": "a2bcda496bfca613",
+          "text": "↗",
+          "score": 0
+        },
+        {
+          "id": "4e22656662faf190",
+          "text": "←",
+          "score": 5
+        },
+        {
+          "id": "4ad5a36b734f26f6",
+          "text": "↑",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "4e22656662faf190",
+      "explanation": "Transformasi adalah putaran 180 derajat.",
+      "display": "monospace",
+      "fingerprint": "5e4e5afa7ee46fead50f3baaf932211c1b891f95ebd25cbe6e870837ecfe9107"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-32",
+      "section": "TIU",
+      "topic": "Figural analogi",
+      "difficulty": "mixed",
+      "prompt": "Hubungan ●○ : ○● sepadan dengan ■□ : ...",
+      "options": [
+        {
+          "id": "b867cd9b73209415",
+          "text": "■□",
+          "score": 0
+        },
+        {
+          "id": "8d9d93d6a2c88508",
+          "text": "□■",
+          "score": 5
+        },
+        {
+          "id": "55a518cdb52b952c",
+          "text": "○●",
+          "score": 0
+        },
+        {
+          "id": "162f8564567d5755",
+          "text": "□□",
+          "score": 0
+        },
+        {
+          "id": "4a1325572c592ce8",
+          "text": "■■",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "8d9d93d6a2c88508",
+      "explanation": "Kedua posisi bertukar.",
+      "display": "monospace",
+      "fingerprint": "a15006ec5111f0b9922b1255b3ed01fb206941adb9aa1db1e2e689f1ac1dfb88"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-33",
+      "section": "TIU",
+      "topic": "Figural analogi",
+      "difficulty": "mixed",
+      "prompt": "Hubungan △ : ▲ sepadan dengan □ : ...",
+      "options": [
+        {
+          "id": "02c65386b6c17225",
+          "text": "○",
+          "score": 0
+        },
+        {
+          "id": "32c445b0c0ac65fa",
+          "text": "◆",
+          "score": 0
+        },
+        {
+          "id": "9f71d3c239bbd923",
+          "text": "□",
+          "score": 0
+        },
+        {
+          "id": "a57fd41730908471",
+          "text": "■",
+          "score": 5
+        },
+        {
+          "id": "253cb7fac2487ad1",
+          "text": "△",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "a57fd41730908471",
+      "explanation": "Bentuk dipertahankan tetapi isinya diubah dari kosong menjadi penuh.",
+      "display": "monospace",
+      "fingerprint": "e7399d810de9d3209f274a5fea27645cc756c5f052e07a29c7862ee9ecf9415f"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-34",
+      "section": "TIU",
+      "topic": "Figural matriks",
+      "difficulty": "mixed",
+      "prompt": "Lengkapi matriks gambar (tiap baris):\n○ │ ○○ │ ○○○\n□ │ □□ │ □□□\n△ │ △△ │ ?",
+      "options": [
+        {
+          "id": "4edb1cd130c9bbeb",
+          "text": "△△",
+          "score": 0
+        },
+        {
+          "id": "9786ecef051eac52",
+          "text": "○○○",
+          "score": 0
+        },
+        {
+          "id": "7d00ea49e4660456",
+          "text": "□□□",
+          "score": 0
+        },
+        {
+          "id": "ee4c77354c9a625a",
+          "text": "△△△",
+          "score": 5
+        },
+        {
+          "id": "54985ec260a58789",
+          "text": "△",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "ee4c77354c9a625a",
+      "explanation": "Pada tiap baris, jumlah bentuk menurut kolom adalah 1, 2, 3 dan jenis bentuk tetap.",
+      "display": "monospace",
+      "fingerprint": "003d80edfadcd44853148eae59faf3d50e6815f24a7698b28b09f1e531fab0b9"
+    },
+    {
+      "id": "SKD-20261225-001-TIU-35",
+      "section": "TIU",
+      "topic": "Figural matriks",
+      "difficulty": "mixed",
+      "prompt": "Lengkapi matriks panah:\n↑ │ → │ ↓\n→ │ ↓ │ ←\n↓ │ ← │ ?",
+      "options": [
+        {
+          "id": "ff50631f8eb75f5f",
+          "text": "→",
+          "score": 0
+        },
+        {
+          "id": "f780c4eb8544931b",
+          "text": "↓",
+          "score": 0
+        },
+        {
+          "id": "e4748018d62af134",
+          "text": "↑",
+          "score": 5
+        },
+        {
+          "id": "65d065b0e3fa0b51",
+          "text": "←",
+          "score": 0
+        },
+        {
+          "id": "05558db50b4e0cee",
+          "text": "↘",
+          "score": 0
+        }
+      ],
+      "bestOptionId": "e4748018d62af134",
+      "explanation": "Setiap langkah kanan maupun bawah memutar panah 90 derajat searah jarum jam.",
+      "display": "monospace",
+      "fingerprint": "68a519779ed4d3317fce0658b74f71effe7a387aae8449379e2289deff6481e1"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-01",
+      "section": "TKP",
+      "topic": "Pelayanan publik",
+      "difficulty": "mixed",
+      "prompt": "Seorang lansia kebingungan menggunakan mesin antrean digital saat loket ramai. Apa tindakan Anda?",
+      "options": [
+        {
+          "id": "3b5edae816226c49",
+          "text": "Membantu sesuai kebutuhan, memastikan nomor antrean diterbitkan, dan tetap menjaga urutan antrean",
+          "score": 5
+        },
+        {
+          "id": "57529513a6290ca7",
+          "text": "Mengantar ke meja informasi dan memastikan petugas tersedia",
+          "score": 4
+        },
+        {
+          "id": "9613018717f77126",
+          "text": "Menyuruhnya kembali dengan pendamping",
+          "score": 1
+        },
+        {
+          "id": "e7c8187e68157ba2",
+          "text": "Menjelaskan langkah penggunaan mesin dari loket",
+          "score": 3
+        },
+        {
+          "id": "067ab6fa005be721",
+          "text": "Meminta lansia menunggu sampai semua pemohon selesai",
+          "score": 2
+        }
+      ],
+      "bestOptionId": "3b5edae816226c49",
+      "explanation": "Respons terbaik menggabungkan aksesibilitas, ketepatan bantuan, dan keadilan antrean.",
+      "fingerprint": "5d82c14b8b7a69bd60b9c8f364e6ebd3537376292ed5388ed1e19b614e00735b"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-02",
+      "section": "TKP",
+      "topic": "Pelayanan publik",
+      "difficulty": "mixed",
+      "prompt": "Warga datang dengan berkas kurang lengkap dari lokasi yang jauh. Anda akan ...",
+      "options": [
+        {
+          "id": "10bd6158655ec6d3",
+          "text": "Menolak sambil meminta warga mencari informasi sendiri",
+          "score": 2
+        },
+        {
+          "id": "e05eb83547f14d36",
+          "text": "Memberikan tautan panduan tanpa penjelasan tambahan",
+          "score": 3
+        },
+        {
+          "id": "c78c6470dd2b6d1e",
+          "text": "Menjelaskan persyaratan dan jadwal kunjungan ulang",
+          "score": 4
+        },
+        {
+          "id": "b22df71edd3f45aa",
+          "text": "Memproses berkas yang tidak memenuhi aturan demi menghindari keluhan",
+          "score": 1
+        },
+        {
+          "id": "9d1a1ce5a802deba",
+          "text": "Menjelaskan kekurangan, memberi daftar persyaratan dan pilihan penyelesaian resmi yang paling praktis",
+          "score": 5
+        }
+      ],
+      "bestOptionId": "9d1a1ce5a802deba",
+      "explanation": "Pelayanan responsif tetap harus mengikuti persyaratan yang berlaku.",
+      "fingerprint": "7bb7c96f14c31dd10312bc5e84d6ca46c07351a3e976e651cb30ce46f7afc462"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-03",
+      "section": "TKP",
+      "topic": "Pelayanan publik",
+      "difficulty": "mixed",
+      "prompt": "Seorang pemohon marah karena jadwal layanan mundur akibat gangguan sistem. Anda ...",
+      "options": [
+        {
+          "id": "487703ca2cc94464",
+          "text": "Menyalahkan pemohon karena datang pada hari sibuk",
+          "score": 1
+        },
+        {
+          "id": "1c3e00ecdb96b482",
+          "text": "Mendengarkan, meminta maaf atas gangguan, menjelaskan estimasi yang diketahui dan menawarkan alternatif resmi",
+          "score": 5
+        },
+        {
+          "id": "edc0ec73ddb76114",
+          "text": "Meminta maaf serta memberikan informasi gangguan",
+          "score": 4
+        },
+        {
+          "id": "e1c33aecf2b9dc87",
+          "text": "Meminta warga menunggu tanpa kejelasan",
+          "score": 2
+        },
+        {
+          "id": "e5c4a6fbe2720ade",
+          "text": "Mengarahkan ke pengaduan setelah memberi penjelasan singkat",
+          "score": 3
+        }
+      ],
+      "bestOptionId": "1c3e00ecdb96b482",
+      "explanation": "Empati, transparansi, dan solusi yang dapat dijalankan lebih baik daripada sekadar penjelasan.",
+      "fingerprint": "fd9dd9987ac698f0f648ccb48eda34d33afe45d81a4c7e02e44fbff8b494e302"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-04",
+      "section": "TKP",
+      "topic": "Pelayanan publik",
+      "difficulty": "mixed",
+      "prompt": "Seorang pemohon tuli datang untuk mendapatkan informasi layanan. Anda ...",
+      "options": [
+        {
+          "id": "ce77e978b0b003db",
+          "text": "Meminta pemohon kembali saat ada petugas khusus meski bantuan tersedia",
+          "score": 2
+        },
+        {
+          "id": "fa7ddf0d5be30876",
+          "text": "Menawarkan komunikasi tertulis secara langsung",
+          "score": 4
+        },
+        {
+          "id": "cb4fde339d078e02",
+          "text": "Menolak melayani tanpa pendamping",
+          "score": 1
+        },
+        {
+          "id": "2741f99309f8fd16",
+          "text": "Memberikan brosur lengkap dan nomor kontak",
+          "score": 3
+        },
+        {
+          "id": "c25df711915f0d92",
+          "text": "Menanyakan cara komunikasi yang diinginkan dan menggunakan sarana yang tersedia untuk memastikan pemahaman",
+          "score": 5
+        }
+      ],
+      "bestOptionId": "c25df711915f0d92",
+      "explanation": "Akses komunikasi sesuai kebutuhan dan konfirmasi pemahaman mendukung pelayanan setara.",
+      "fingerprint": "19129ac0b5889a0ca8ba23700c5461359e5334c44b2aa45a6a884540c20ee67a"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-05",
+      "section": "TKP",
+      "topic": "Pelayanan publik",
+      "difficulty": "mixed",
+      "prompt": "Anda melihat keluhan antrean berulang walau petugas berusaha cepat. Anda ...",
+      "options": [
+        {
+          "id": "febc8bcad04cfaeb",
+          "text": "Mempercepat pekerjaan sendiri saja tanpa mengatasi akar masalah",
+          "score": 2
+        },
+        {
+          "id": "be2506a7141f2398",
+          "text": "Membagikan saran kepada rekan untuk dicoba",
+          "score": 3
+        },
+        {
+          "id": "443df3f853e39364",
+          "text": "Mengumpulkan data antrean, mengusulkan perbaikan yang terukur, dan meneruskan lewat jalur yang tepat",
+          "score": 5
+        },
+        {
+          "id": "8cdea5e492f6a35c",
+          "text": "Mengusulkan penambahan petugas berdasarkan pengamatan",
+          "score": 4
+        },
+        {
+          "id": "be5e91d17c892030",
+          "text": "Mengabaikan keluhan karena bukan tanggung jawab pribadi",
+          "score": 1
+        }
+      ],
+      "bestOptionId": "443df3f853e39364",
+      "explanation": "Perbaikan berkelanjutan membutuhkan bukti, koordinasi, dan evaluasi.",
+      "fingerprint": "8e0f2bc5dbb58598cdbed5275e5d8bbb5d18643127a492d5dd8a40905bce7987"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-06",
+      "section": "TKP",
+      "topic": "Pelayanan publik",
+      "difficulty": "mixed",
+      "prompt": "Pemohon meminta diprioritaskan karena mengenal pimpinan. Anda ...",
+      "options": [
+        {
+          "id": "5c4c53e6306d44ed",
+          "text": "Menjelaskan aturan antrean dan menerapkan prioritas hanya sesuai kriteria resmi",
+          "score": 5
+        },
+        {
+          "id": "169ea9ff5e6135ed",
+          "text": "Mendahulukannya karena takut hubungan dengan pimpinan",
+          "score": 1
+        },
+        {
+          "id": "1db7961a28f046f6",
+          "text": "Menolak sopan dan mengarahkannya mengambil nomor",
+          "score": 4
+        },
+        {
+          "id": "4762d3b2818d7841",
+          "text": "Menunda melayaninya tanpa alasan yang jelas",
+          "score": 2
+        },
+        {
+          "id": "09417e31244de10a",
+          "text": "Meminta atasan mengonfirmasi aturan sebelum memproses",
+          "score": 3
+        }
+      ],
+      "bestOptionId": "5c4c53e6306d44ed",
+      "explanation": "Pelayanan adil tidak bergantung kedekatan; pengecualian hanya mengikuti aturan.",
+      "fingerprint": "5d2164ed1d02a8e7d8cc087b2ea36af6b3ad744f69546c8b1f8411f8ad61cd75"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-07",
+      "section": "TKP",
+      "topic": "Pelayanan publik",
+      "difficulty": "mixed",
+      "prompt": "Informasi di papan layanan berbeda dengan laman resmi yang diperbarui. Anda ...",
+      "options": [
+        {
+          "id": "05e02ca8d3094d65",
+          "text": "Meminta pemohon memilih sendiri informasi yang dipercaya",
+          "score": 2
+        },
+        {
+          "id": "6c5831d066312410",
+          "text": "Memverifikasi aturan yang berlaku, menyampaikan informasi akurat, dan meminta papan diperbarui",
+          "score": 5
+        },
+        {
+          "id": "31f5ad4c5c09fb57",
+          "text": "Menghubungi petugas informasi untuk menjawab pemohon",
+          "score": 3
+        },
+        {
+          "id": "29c8a622a4314b42",
+          "text": "Menunjukkan laman resmi dan melaporkan perbedaan",
+          "score": 4
+        },
+        {
+          "id": "6a13db72af9c7fa7",
+          "text": "Menggunakan papan lama tanpa memeriksa perubahan",
+          "score": 1
+        }
+      ],
+      "bestOptionId": "6c5831d066312410",
+      "explanation": "Informasi konsisten dan tindakan korektif mencegah kesalahan berulang.",
+      "fingerprint": "4163039166d3c7bef2bb39391e39d4179ebe29036998f6f4e1e7163e9c25bebc"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-08",
+      "section": "TKP",
+      "topic": "Pelayanan publik",
+      "difficulty": "mixed",
+      "prompt": "Pemohon menelepon menjelang akhir jam kerja untuk menanyakan prosedur mendesak. Anda ...",
+      "options": [
+        {
+          "id": "e218aba10ceae2f7",
+          "text": "Memberikan informasi yang dapat dipastikan, menjelaskan batas layanan dan kanal lanjutan",
+          "score": 5
+        },
+        {
+          "id": "15680fa0973d7a46",
+          "text": "Menjawab prosedur utama dan menginformasikan jam kerja berikutnya",
+          "score": 4
+        },
+        {
+          "id": "c30f8829d28d3bee",
+          "text": "Meminta menelepon kembali tanpa mengecek kebutuhannya",
+          "score": 2
+        },
+        {
+          "id": "cf65341c4786947d",
+          "text": "Mengakhiri panggilan tanpa penjelasan",
+          "score": 1
+        },
+        {
+          "id": "42543ad91fc63458",
+          "text": "Mengirim tautan panduan resmi",
+          "score": 3
+        }
+      ],
+      "bestOptionId": "e218aba10ceae2f7",
+      "explanation": "Layanan tetap ramah dan informatif sambil menghormati batas operasional.",
+      "fingerprint": "1999352238819816cb2ee49f72c20177bb88c78614875664395727f0140d8d94"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-09",
+      "section": "TKP",
+      "topic": "Jejaring kerja",
+      "difficulty": "mixed",
+      "prompt": "Dua unit membutuhkan data yang sama tetapi memakai format berbeda. Anda ...",
+      "options": [
+        {
+          "id": "4beeb7d49c4f7af5",
+          "text": "Menyerahkan perbedaan sepenuhnya kepada unit lain",
+          "score": 2
+        },
+        {
+          "id": "3709cc054cdf4817",
+          "text": "Menginisiasi kesepakatan format bersama dengan kebutuhan dan tanggung jawab yang jelas",
+          "score": 5
+        },
+        {
+          "id": "6596297928e33a92",
+          "text": "Mengajak kedua unit membandingkan format masing-masing",
+          "score": 4
+        },
+        {
+          "id": "05064c642128c92e",
+          "text": "Membuat format konversi untuk unit sendiri",
+          "score": 3
+        },
+        {
+          "id": "1f6155c82c8fee10",
+          "text": "Menolak berbagi data yang sebenarnya boleh dibagikan",
+          "score": 1
+        }
+      ],
+      "bestOptionId": "3709cc054cdf4817",
+      "explanation": "Kolaborasi yang disepakati bersama menyelesaikan akar masalah dan menjaga konsistensi.",
+      "fingerprint": "75b9e38e233761d7d48ca67adbb31388cd33c0a73aa4f349f4e18b13f823855d"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-10",
+      "section": "TKP",
+      "topic": "Jejaring kerja",
+      "difficulty": "mixed",
+      "prompt": "Mitra eksternal belum mengirim dokumen yang dibutuhkan proyek. Anda ...",
+      "options": [
+        {
+          "id": "157c9c84b0c823a5",
+          "text": "Mengingatkan mitra dan meminta estimasi",
+          "score": 4
+        },
+        {
+          "id": "0534f04443330747",
+          "text": "Mempermalukan mitra di forum umum",
+          "score": 1
+        },
+        {
+          "id": "501198a21492dbf6",
+          "text": "Menghubungi mitra secara profesional, mencari hambatan, dan menyepakati tenggat serta rencana cadangan",
+          "score": 5
+        },
+        {
+          "id": "fad90108a67795d0",
+          "text": "Mengirim ulang permintaan tanpa menawarkan solusi",
+          "score": 3
+        },
+        {
+          "id": "1151baf00a8c414f",
+          "text": "Menyelesaikan bagian sendiri dan menunggu",
+          "score": 2
+        }
+      ],
+      "bestOptionId": "501198a21492dbf6",
+      "explanation": "Komunikasi proaktif, solusi bersama, dan rencana cadangan menjaga tujuan proyek.",
+      "fingerprint": "e3c14288059653e423cc4b3aee08d5edfe59d666d7af1e96791697cf8dc69c42"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-11",
+      "section": "TKP",
+      "topic": "Jejaring kerja",
+      "difficulty": "mixed",
+      "prompt": "Rekan baru belum mengenal narahubung penting dalam pekerjaan lintas unit. Anda ...",
+      "options": [
+        {
+          "id": "3486b664701477a6",
+          "text": "Memberikan daftar kontak dan fungsi masing-masing",
+          "score": 4
+        },
+        {
+          "id": "d31d470a84755d4e",
+          "text": "Memperkenalkan narahubung dan menjelaskan alur koordinasi agar rekan dapat mandiri",
+          "score": 5
+        },
+        {
+          "id": "b069c630e89189f1",
+          "text": "Mengarahkan untuk mencari kontak sendiri",
+          "score": 2
+        },
+        {
+          "id": "883cec9dd3405c8c",
+          "text": "Menyimpan informasi kontak agar tetap diperlukan",
+          "score": 1
+        },
+        {
+          "id": "f07992e7cd9434e5",
+          "text": "Menawarkan bantuan jika rekan mengalami kendala",
+          "score": 3
+        }
+      ],
+      "bestOptionId": "d31d470a84755d4e",
+      "explanation": "Berbagi jaringan dan konteks memperkuat kapasitas tim.",
+      "fingerprint": "1d23c209729124bce9316abd1cd2811cfdbb7ea415c2ba29cfa78ce9d05e3dc6"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-12",
+      "section": "TKP",
+      "topic": "Jejaring kerja",
+      "difficulty": "mixed",
+      "prompt": "Dalam rapat lintas bidang, dua anggota berselisih mengenai metode kerja. Anda ...",
+      "options": [
+        {
+          "id": "0ab6647179c5bbfe",
+          "text": "Meminta pimpinan memilih metode tanpa diskusi lanjutan",
+          "score": 3
+        },
+        {
+          "id": "2df56debf13ab5f3",
+          "text": "Memihak teman dekat tanpa menilai metode",
+          "score": 1
+        },
+        {
+          "id": "3cbfe29dd4c84e46",
+          "text": "Memfasilitasi pembahasan bukti, tujuan bersama, dan keputusan yang disepakati",
+          "score": 5
+        },
+        {
+          "id": "bb925a340cf30423",
+          "text": "Menghindari topik agar rapat cepat selesai",
+          "score": 2
+        },
+        {
+          "id": "22d89f21e763f241",
+          "text": "Mendengarkan kedua pihak dan menyarankan jalan tengah",
+          "score": 4
+        }
+      ],
+      "bestOptionId": "3cbfe29dd4c84e46",
+      "explanation": "Kolaborasi efektif menempatkan tujuan dan bukti di atas kedekatan personal.",
+      "fingerprint": "20afa6b3fe456088ac45f19758f3fe56549a30cc5b102ad5f92bac33cb99c181"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-13",
+      "section": "TKP",
+      "topic": "Jejaring kerja",
+      "difficulty": "mixed",
+      "prompt": "Anda mendapat undangan forum yang relevan dengan target unit. Anggaran waktu terbatas. Anda ...",
+      "options": [
+        {
+          "id": "ce1a2380c6408236",
+          "text": "Menghadiri seluruh forum tanpa mengurus tugas utama",
+          "score": 1
+        },
+        {
+          "id": "f189d7e743f568b5",
+          "text": "Mengusulkan perwakilan lain serta meminta ringkasan",
+          "score": 4
+        },
+        {
+          "id": "0d80c02a83c096a1",
+          "text": "Mengikuti sebagian sesi penting bila jadwal memungkinkan",
+          "score": 3
+        },
+        {
+          "id": "705a187c9566d2cd",
+          "text": "Memeriksa relevansi, berkoordinasi dengan atasan, dan membagikan hasil yang bermanfaat",
+          "score": 5
+        },
+        {
+          "id": "71caa16d22c9432a",
+          "text": "Menunda keputusan hingga kesempatan lewat",
+          "score": 2
+        }
+      ],
+      "bestOptionId": "705a187c9566d2cd",
+      "explanation": "Pengembangan jejaring perlu tujuan, koordinasi, dan akuntabilitas.",
+      "fingerprint": "d8138e26b63866992e82bb28e02a70e0f33447b0e3002fb4f57eee61d8a3d432"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-14",
+      "section": "TKP",
+      "topic": "Jejaring kerja",
+      "difficulty": "mixed",
+      "prompt": "Tim lain meminta bantuan saat Anda juga memiliki tenggat. Anda ...",
+      "options": [
+        {
+          "id": "a76ee751b223f72d",
+          "text": "Mengarahkan tim ke rekan yang mungkin tersedia",
+          "score": 3
+        },
+        {
+          "id": "01d4d00bf8394a15",
+          "text": "Menolak tanpa membahas alternatif",
+          "score": 2
+        },
+        {
+          "id": "3dce0446188d2401",
+          "text": "Menjanjikan semua bantuan meski tahu pekerjaan utama terbengkalai",
+          "score": 1
+        },
+        {
+          "id": "068e2fedbfafdabd",
+          "text": "Menilai prioritas bersama, menawarkan bantuan sesuai kapasitas, dan menyepakati pembagian tugas",
+          "score": 5
+        },
+        {
+          "id": "d6ab2bfd4edab299",
+          "text": "Membantu sebagian pekerjaan yang tidak mengganggu tenggat",
+          "score": 4
+        }
+      ],
+      "bestOptionId": "068e2fedbfafdabd",
+      "explanation": "Dukungan antartim harus realistis, terkoordinasi, dan tidak mengabaikan tanggung jawab.",
+      "fingerprint": "11e8f020953b1bebb906a41213e4df771742bfdf9ddfe741394ce736d46c1917"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-15",
+      "section": "TKP",
+      "topic": "Jejaring kerja",
+      "difficulty": "mixed",
+      "prompt": "Pihak mitra memberi masukan kritis atas produk tim Anda. Anda ...",
+      "options": [
+        {
+          "id": "290d5d31962bd108",
+          "text": "Membela hasil tim sebelum memahami kritik",
+          "score": 2
+        },
+        {
+          "id": "675fad41439dc41e",
+          "text": "Menghentikan komunikasi dengan mitra",
+          "score": 1
+        },
+        {
+          "id": "6473d0a984ba4491",
+          "text": "Menyampaikan masukan ke atasan tanpa pembahasan",
+          "score": 3
+        },
+        {
+          "id": "5167a496f2b18336",
+          "text": "Mengucapkan terima kasih dan mencatat masukan",
+          "score": 4
+        },
+        {
+          "id": "18e0ceac7c7644a6",
+          "text": "Meminta contoh konkret, mendiskusikannya dengan tim, dan menindaklanjuti jika relevan",
+          "score": 5
+        }
+      ],
+      "bestOptionId": "18e0ceac7c7644a6",
+      "explanation": "Umpan balik yang dipahami serta ditindaklanjuti membangun relasi dan kualitas.",
+      "fingerprint": "53fce40ae27daf195c850abdb59511567fe80e2dd3bd0e2ec334df2031a15834"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-16",
+      "section": "TKP",
+      "topic": "Jejaring kerja",
+      "difficulty": "mixed",
+      "prompt": "Anda bergabung dalam proyek dengan anggota dari berbagai instansi yang tidak saling mengenal. Anda ...",
+      "options": [
+        {
+          "id": "b9f071d9f4c239c9",
+          "text": "Berkomunikasi hanya dengan instansi sendiri",
+          "score": 2
+        },
+        {
+          "id": "32e5f613619354e6",
+          "text": "Menunggu ketua memberikan arahan sambil mempelajari proyek",
+          "score": 3
+        },
+        {
+          "id": "aada51345d398007",
+          "text": "Mengabaikan anggota yang tidak dikenal",
+          "score": 1
+        },
+        {
+          "id": "80db9cda815e28a4",
+          "text": "Mengusulkan kesepakatan tujuan, kanal komunikasi, peran, dan jadwal evaluasi",
+          "score": 5
+        },
+        {
+          "id": "161119bb3ed304ef",
+          "text": "Membuka percakapan untuk mengenal peran anggota",
+          "score": 4
+        }
+      ],
+      "bestOptionId": "80db9cda815e28a4",
+      "explanation": "Jaringan kerja memerlukan kejelasan peran, komunikasi, dan tujuan kolektif.",
+      "fingerprint": "1de25c5e51a5de4a355623d64acfbff374b615a33415f86c1b1109b382f980e0"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-17",
+      "section": "TKP",
+      "topic": "Sosial budaya",
+      "difficulty": "mixed",
+      "prompt": "Rekan memiliki kebiasaan komunikasi berbeda yang awalnya Anda anggap terlalu langsung. Anda ...",
+      "options": [
+        {
+          "id": "448d52acd2b8754c",
+          "text": "Memberi label negatif berdasarkan asal budaya",
+          "score": 1
+        },
+        {
+          "id": "6bcf8f2ba2a4c6ef",
+          "text": "Mempelajari kebiasaan komunikasinya dan beradaptasi",
+          "score": 4
+        },
+        {
+          "id": "c68684619163ffe0",
+          "text": "Mengklarifikasi maksudnya secara terbuka dan menyepakati cara komunikasi yang saling menghargai",
+          "score": 5
+        },
+        {
+          "id": "8f81e6dd9dc1362f",
+          "text": "Mengurangi interaksi dengannya",
+          "score": 2
+        },
+        {
+          "id": "71b0f77995f95fd5",
+          "text": "Meminta masukan rekan lain tentang cara berinteraksi",
+          "score": 3
+        }
+      ],
+      "bestOptionId": "c68684619163ffe0",
+      "explanation": "Dialog dan adaptasi mengurangi salah paham tanpa stereotip.",
+      "fingerprint": "644204e088fe4dc35f04a334e13a228eed9ab95c286c061e9a21d77fe86fbd43"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-18",
+      "section": "TKP",
+      "topic": "Sosial budaya",
+      "difficulty": "mixed",
+      "prompt": "Jadwal kegiatan tim bertepatan dengan hari penting keagamaan beberapa anggota. Anda ...",
+      "options": [
+        {
+          "id": "1818ab9b76da2e4b",
+          "text": "Mendiskusikan jadwal alternatif yang menjaga tugas dan menghormati kebutuhan anggota",
+          "score": 5
+        },
+        {
+          "id": "873b93ef2da98510",
+          "text": "Mempertahankan jadwal tanpa memahami kebutuhan",
+          "score": 2
+        },
+        {
+          "id": "a7ec17f9dcb10f50",
+          "text": "Mengusulkan pergantian jadwal kepada koordinator",
+          "score": 4
+        },
+        {
+          "id": "a8b57386077175d6",
+          "text": "Menyatakan kebutuhan agama anggota tidak pantas dipertimbangkan",
+          "score": 1
+        },
+        {
+          "id": "5df1a4b76f32153f",
+          "text": "Menawarkan pengaturan kehadiran secara fleksibel jika diizinkan",
+          "score": 3
+        }
+      ],
+      "bestOptionId": "1818ab9b76da2e4b",
+      "explanation": "Penghargaan terhadap perbedaan dapat diselaraskan dengan kewajiban organisasi.",
+      "fingerprint": "a2caee23f7d5db915774c3666b4e56d3552e8011eb64879cadb0aba7af91c797"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-19",
+      "section": "TKP",
+      "topic": "Sosial budaya",
+      "difficulty": "mixed",
+      "prompt": "Warga baru dikucilkan dalam kegiatan lingkungan karena aksennya. Anda ...",
+      "options": [
+        {
+          "id": "c523452311886964",
+          "text": "Menunggu warga lain mulai menerima",
+          "score": 2
+        },
+        {
+          "id": "1924b9d51512b170",
+          "text": "Membenarkan pengucilan demi kenyamanan mayoritas",
+          "score": 1
+        },
+        {
+          "id": "2436f65bf7e5652f",
+          "text": "Mendampingi warga baru dalam kegiatan tertentu",
+          "score": 3
+        },
+        {
+          "id": "c1ff5488a64482f1",
+          "text": "Mengajak warga baru berpartisipasi dan berdialog dengan kelompok tentang perlakuan setara",
+          "score": 5
+        },
+        {
+          "id": "3835bc293900fcf0",
+          "text": "Mengundangnya bergabung dan mengenalkan anggota lain",
+          "score": 4
+        }
+      ],
+      "bestOptionId": "c1ff5488a64482f1",
+      "explanation": "Inklusi aktif dan dialog membantu mengurangi diskriminasi.",
+      "fingerprint": "3180febc70bb858e5650cbbef5c1d3bc79417d20d97afbe1926099a0173dbf24"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-20",
+      "section": "TKP",
+      "topic": "Sosial budaya",
+      "difficulty": "mixed",
+      "prompt": "Pada acara kantor, menu tidak sesuai kebutuhan diet terkait budaya sebagian rekan. Anda ...",
+      "options": [
+        {
+          "id": "a6955b41d31cabbe",
+          "text": "Mengolok kebutuhan mereka",
+          "score": 1
+        },
+        {
+          "id": "21e79dae3aa4a077",
+          "text": "Meminta mereka membawa makanan sendiri meski pilihan bisa disediakan",
+          "score": 2
+        },
+        {
+          "id": "34e68f3cfe6df16b",
+          "text": "Mengusulkan tambahan menu yang sesuai",
+          "score": 4
+        },
+        {
+          "id": "ce716eaed641705f",
+          "text": "Memberitahu rekan apa saja menu yang tersedia",
+          "score": 3
+        },
+        {
+          "id": "7ba8a658eb35e3f1",
+          "text": "Menanyakan kebutuhan dan mengatur pilihan menu yang wajar serta inklusif",
+          "score": 5
+        }
+      ],
+      "bestOptionId": "7ba8a658eb35e3f1",
+      "explanation": "Kebutuhan berbeda dihargai melalui alternatif yang layak.",
+      "fingerprint": "997fe1fbf73617c4e03bdb019d2b7449ff7d6641c4be78fa103819362323b4ad"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-21",
+      "section": "TKP",
+      "topic": "Sosial budaya",
+      "difficulty": "mixed",
+      "prompt": "Rekan melontarkan lelucon stereotip di depan anggota tim. Anda ...",
+      "options": [
+        {
+          "id": "415aadd62167859b",
+          "text": "Ikut tertawa dan mengulangi lelucon",
+          "score": 1
+        },
+        {
+          "id": "10955945d1c9100d",
+          "text": "Diam walau menyadari lelucon merendahkan",
+          "score": 2
+        },
+        {
+          "id": "58d4ccf11397d5a4",
+          "text": "Mengalihkan pembicaraan dan memeriksa kenyamanan pihak terdampak",
+          "score": 3
+        },
+        {
+          "id": "f0dcb0f3ef52ae8d",
+          "text": "Menanggapi dengan tenang bahwa lelucon tidak tepat dan mendukung suasana saling hormat; laporkan jika berulang sesuai aturan",
+          "score": 5
+        },
+        {
+          "id": "98fd0389c24bc2f9",
+          "text": "Berbicara pribadi dengan rekan tentang dampaknya",
+          "score": 4
+        }
+      ],
+      "bestOptionId": "f0dcb0f3ef52ae8d",
+      "explanation": "Respons paling baik menghentikan perilaku merendahkan, mendukung pihak terdampak, dan mengikuti prosedur.",
+      "fingerprint": "2d898a54df20ffe810cbe355d311105ff3683aba5038ff51f2dae8a1f1877d22"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-22",
+      "section": "TKP",
+      "topic": "Sosial budaya",
+      "difficulty": "mixed",
+      "prompt": "Saat sosialisasi di daerah, sebagian warga sulit memahami bahasa formal. Anda ...",
+      "options": [
+        {
+          "id": "6ba03c8e813f174d",
+          "text": "Menggunakan contoh sehari-hari dan materi visual",
+          "score": 4
+        },
+        {
+          "id": "5219539c6b0e75ed",
+          "text": "Menyesuaikan bahasa dengan sederhana dan memanfaatkan penerjemah lokal jika diperlukan, lalu mengecek pemahaman",
+          "score": 5
+        },
+        {
+          "id": "7e9656f3eb3c9718",
+          "text": "Mengulang bahasa formal dengan suara lebih keras",
+          "score": 2
+        },
+        {
+          "id": "56553223affefa1f",
+          "text": "Menganggap warga tidak mampu memahami informasi",
+          "score": 1
+        },
+        {
+          "id": "8fc91ada15678039",
+          "text": "Membagikan ringkasan tertulis yang sederhana",
+          "score": 3
+        }
+      ],
+      "bestOptionId": "5219539c6b0e75ed",
+      "explanation": "Adaptasi komunikasi yang menghormati konteks meningkatkan akses informasi.",
+      "fingerprint": "fc4eda249f3ed3211f6b9a814709af493d3de593714e4170dfc3ae86a073337f"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-23",
+      "section": "TKP",
+      "topic": "Sosial budaya",
+      "difficulty": "mixed",
+      "prompt": "Dua kelompok masyarakat berbeda adat mengusulkan lokasi acara yang berbeda. Anda ...",
+      "options": [
+        {
+          "id": "c11a2b64401b6eda",
+          "text": "Mengajak perwakilan membandingkan kelebihan lokasi",
+          "score": 4
+        },
+        {
+          "id": "782f229d736b4382",
+          "text": "Menawarkan lokasi tengah jika memungkinkan",
+          "score": 3
+        },
+        {
+          "id": "b40d4fa553c7eb2f",
+          "text": "Menolak salah satu karena adatnya berbeda",
+          "score": 1
+        },
+        {
+          "id": "2d72555c98a7b98a",
+          "text": "Memilih lokasi berdasarkan suara kelompok paling dominan tanpa diskusi",
+          "score": 2
+        },
+        {
+          "id": "8a82dfe3910a3cf7",
+          "text": "Memfasilitasi dialog berdasarkan kebutuhan, akses, dan kesepakatan yang menghormati kedua pihak",
+          "score": 5
+        }
+      ],
+      "bestOptionId": "8a82dfe3910a3cf7",
+      "explanation": "Keputusan inklusif mencari titik temu dan mempertimbangkan kebutuhan semua pihak.",
+      "fingerprint": "720aeac0b29f045f03fe4e3080bf8c018efdfa663f7044489eb0310282cc53f0"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-24",
+      "section": "TKP",
+      "topic": "Adaptasi TIK",
+      "difficulty": "mixed",
+      "prompt": "Instansi menerapkan aplikasi baru yang belum Anda kuasai. Anda ...",
+      "options": [
+        {
+          "id": "e9e2d622c4f50579",
+          "text": "Mempelajari panduan, mengikuti pelatihan, berlatih dengan data uji, dan meminta bantuan jika perlu",
+          "score": 5
+        },
+        {
+          "id": "b758baa691c83e3b",
+          "text": "Mengikuti pelatihan lalu mencoba aplikasi",
+          "score": 4
+        },
+        {
+          "id": "5029fd7487a1146a",
+          "text": "Meminta rekan mendemonstrasikan fungsi dasar",
+          "score": 3
+        },
+        {
+          "id": "fe606bf0485333f4",
+          "text": "Menunda menggunakan hingga terpaksa",
+          "score": 2
+        },
+        {
+          "id": "52b5907abc29ccb8",
+          "text": "Meminta orang lain mengerjakan seluruh tugas aplikasi",
+          "score": 1
+        }
+      ],
+      "bestOptionId": "e9e2d622c4f50579",
+      "explanation": "Adaptasi proaktif sekaligus berhati-hati meningkatkan kompetensi dan keamanan.",
+      "fingerprint": "13de6461a257028135bd8ea4b803a0bb45e6e022e6022525c8f3e8b477903c9e"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-25",
+      "section": "TKP",
+      "topic": "Adaptasi TIK",
+      "difficulty": "mixed",
+      "prompt": "Pesan yang tampak dari admin IT meminta kata sandi melalui tautan. Anda ...",
+      "options": [
+        {
+          "id": "51c33b36a2860e09",
+          "text": "Menghapus pesan tanpa membuka tautan",
+          "score": 3
+        },
+        {
+          "id": "b4be63265da630cf",
+          "text": "Memasukkan kata sandi karena pesan tampak mendesak",
+          "score": 1
+        },
+        {
+          "id": "fbd4ceb3c565cdc5",
+          "text": "Tidak memasukkan data, memverifikasi lewat kanal resmi, dan melaporkan dugaan phishing",
+          "score": 5
+        },
+        {
+          "id": "cd17f8774f054ded",
+          "text": "Meneruskan pesan kepada rekan untuk bertanya tanpa peringatan",
+          "score": 2
+        },
+        {
+          "id": "e43d6591c7b00430",
+          "text": "Mengabaikan tautan dan menghubungi admin resmi",
+          "score": 4
+        }
+      ],
+      "bestOptionId": "fbd4ceb3c565cdc5",
+      "explanation": "Verifikasi kanal independen dan pelaporan melindungi akun serta organisasi.",
+      "fingerprint": "3d64e7a6e8259d9b77c4e69152d78700a68703fcc387bde6094cb7dd3feb03cf"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-26",
+      "section": "TKP",
+      "topic": "Adaptasi TIK",
+      "difficulty": "mixed",
+      "prompt": "Anda ingin memakai alat AI untuk merangkum dokumen kerja yang memuat data pribadi. Anda ...",
+      "options": [
+        {
+          "id": "3996607753d621cb",
+          "text": "Menanyakan izin kepada pengelola data sebelum menggunakan alat",
+          "score": 3
+        },
+        {
+          "id": "eb15a44c4e55d357",
+          "text": "Memeriksa kebijakan, menggunakan alat yang disetujui dan meminimalkan atau menyamarkan data; memverifikasi hasil",
+          "score": 5
+        },
+        {
+          "id": "d27325a8ec97fa6f",
+          "text": "Menyamarkan sebagian data tanpa mengecek aturan penggunaan",
+          "score": 2
+        },
+        {
+          "id": "a91ffb4ebf7dcf48",
+          "text": "Mengunggah seluruh dokumen ke layanan publik tanpa izin",
+          "score": 1
+        },
+        {
+          "id": "b679644fabf32cd9",
+          "text": "Menggunakan metode internal yang aman tanpa mengunggah data pribadi",
+          "score": 4
+        }
+      ],
+      "bestOptionId": "eb15a44c4e55d357",
+      "explanation": "Pemanfaatan teknologi harus menjaga privasi, mematuhi kebijakan, dan memeriksa akurasi.",
+      "fingerprint": "5d43ec99459c9a66179ed738b1b455d0002f6a973ae83d1551adab9c5285e7f6"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-27",
+      "section": "TKP",
+      "topic": "Adaptasi TIK",
+      "difficulty": "mixed",
+      "prompt": "Aplikasi pendaftaran tidak dapat diakses saat tenggat. Anda ...",
+      "options": [
+        {
+          "id": "790acfe4fbd643ff",
+          "text": "Mencoba berulang tanpa melapor atau memberi kabar",
+          "score": 2
+        },
+        {
+          "id": "771aaaf170143c98",
+          "text": "Melaporkan gangguan dan meminta arahan alternatif",
+          "score": 4
+        },
+        {
+          "id": "c7b3c6abd867dcf2",
+          "text": "Menginformasikan gangguan kepada pengguna sambil menunggu",
+          "score": 3
+        },
+        {
+          "id": "567a121f4e4e446e",
+          "text": "Membuat jalur pengumpulan data pribadi tidak resmi",
+          "score": 1
+        },
+        {
+          "id": "bb2e0d9b63de4f16",
+          "text": "Melaporkan gangguan, mendokumentasikan bukti, memberi informasi resmi dan menjalankan prosedur cadangan yang disetujui",
+          "score": 5
+        }
+      ],
+      "bestOptionId": "bb2e0d9b63de4f16",
+      "explanation": "Pemulihan layanan harus terkoordinasi, transparan, dan aman.",
+      "fingerprint": "0e83c5b8802ff24a43ff422109860997276daf72c4fe5b6e8b3d6ac6b0304f46"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-28",
+      "section": "TKP",
+      "topic": "Adaptasi TIK",
+      "difficulty": "mixed",
+      "prompt": "Rekan ingin membagikan spreadsheet publik yang tanpa sengaja berisi kolom identitas pribadi. Anda ...",
+      "options": [
+        {
+          "id": "b3c814287508d468",
+          "text": "Mengandalkan pengaturan tautan tanpa memeriksa isinya",
+          "score": 2
+        },
+        {
+          "id": "8eea4fab6e9f67dd",
+          "text": "Melaporkan kekhawatiran kepada pengelola data",
+          "score": 3
+        },
+        {
+          "id": "c14c12293c71ce55",
+          "text": "Menghentikan publikasi, memeriksa kewenangan, menghapus data yang tidak diperlukan, dan memastikan versi aman",
+          "score": 5
+        },
+        {
+          "id": "b30471230ffe3bb8",
+          "text": "Membagikan berkas karena akses terlihat mudah",
+          "score": 1
+        },
+        {
+          "id": "ec8973ad0650b83f",
+          "text": "Meminta rekan menghapus kolom sensitif sebelum dibagikan",
+          "score": 4
+        }
+      ],
+      "bestOptionId": "c14c12293c71ce55",
+      "explanation": "Minimisasi data dan pemeriksaan hak akses menjaga privasi.",
+      "fingerprint": "81cd7df32b34e3cae0df8c81432294501de7e249cd2a1f2ab4ce1a8baea75fc6"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-29",
+      "section": "TKP",
+      "topic": "Adaptasi TIK",
+      "difficulty": "mixed",
+      "prompt": "Anda menemukan fitur otomatisasi yang bisa mempercepat pekerjaan rutin. Anda ...",
+      "options": [
+        {
+          "id": "f02b4be06c932bf8",
+          "text": "Menggunakannya hanya untuk pekerjaan pribadi tanpa menilai relevansi",
+          "score": 2
+        },
+        {
+          "id": "77ca74ddc96d0b7a",
+          "text": "Langsung menjalankan pada seluruh data produksi tanpa pengujian",
+          "score": 1
+        },
+        {
+          "id": "c0b35133711f94de",
+          "text": "Menguji pada data non-produksi, menilai risiko dan akurasi, meminta persetujuan, lalu memantau hasil",
+          "score": 5
+        },
+        {
+          "id": "5f6a05af964c79d1",
+          "text": "Membuat demonstrasi kecil untuk ditinjau tim",
+          "score": 4
+        },
+        {
+          "id": "c48e839173755d82",
+          "text": "Mempelajari fitur dan meminta pandangan rekan",
+          "score": 3
+        }
+      ],
+      "bestOptionId": "c0b35133711f94de",
+      "explanation": "Inovasi perlu pengujian, otorisasi, dan pengawasan.",
+      "fingerprint": "9a2f8d1d2c238a2db0ec963ad5ddc113056ece13fa5c348c4af33eec0c6b215f"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-30",
+      "section": "TKP",
+      "topic": "Adaptasi TIK",
+      "difficulty": "mixed",
+      "prompt": "Seorang rekan kesulitan menggunakan sistem digital dan sering salah memasukkan data. Anda ...",
+      "options": [
+        {
+          "id": "d5407ba532290c26",
+          "text": "Mendampingi latihan, membuat panduan singkat, dan mengusulkan verifikasi data sesuai prosedur",
+          "score": 5
+        },
+        {
+          "id": "47bdb22922da28d7",
+          "text": "Meminta rekan menyerahkan kredensial agar Anda mengerjakannya",
+          "score": 1
+        },
+        {
+          "id": "a08a86d8abd49b7b",
+          "text": "Mengoreksi kesalahan diam-diam tanpa memberi pengetahuan",
+          "score": 2
+        },
+        {
+          "id": "355518ae4cbe6b4d",
+          "text": "Mengirim panduan resmi penggunaan sistem",
+          "score": 3
+        },
+        {
+          "id": "ef4317ce69fac45b",
+          "text": "Menjelaskan langkah utama dan menawarkan kesempatan bertanya",
+          "score": 4
+        }
+      ],
+      "bestOptionId": "d5407ba532290c26",
+      "explanation": "Pendampingan meningkatkan kemandirian tanpa melanggar keamanan akun.",
+      "fingerprint": "ae24204605fc130161d391d4b219be9c298c32432386c771bc97e7dfcbe63764"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-31",
+      "section": "TKP",
+      "topic": "Profesionalisme",
+      "difficulty": "mixed",
+      "prompt": "Anda mendapati laporan yang akan dikirim berisi kesalahan perhitungan. Tenggat tinggal satu jam. Anda ...",
+      "options": [
+        {
+          "id": "f66a0b99ce70b873",
+          "text": "Memperbaiki bagian yang salah, memverifikasi hasil, dan menginformasikan dampak waktu kepada pihak terkait",
+          "score": 5
+        },
+        {
+          "id": "a5a226cbfff7a83c",
+          "text": "Memperbaiki kesalahan dan melakukan pemeriksaan ulang sebisanya",
+          "score": 4
+        },
+        {
+          "id": "1cc1ea21fa5c8b36",
+          "text": "Menunda pengiriman tanpa memberi kabar",
+          "score": 2
+        },
+        {
+          "id": "f71c9e6bce67a4f6",
+          "text": "Mengirim laporan yang diketahui keliru",
+          "score": 1
+        },
+        {
+          "id": "a75c2f64f3fea213",
+          "text": "Menghubungi atasan untuk meminta tambahan waktu dengan alasan jelas",
+          "score": 3
+        }
+      ],
+      "bestOptionId": "f66a0b99ce70b873",
+      "explanation": "Kualitas dan akuntabilitas perlu dijaga sekaligus mengelola tenggat.",
+      "fingerprint": "b382085950afba5821d077091907469c813ed44eba4fb4532734b2e522a58a97"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-32",
+      "section": "TKP",
+      "topic": "Profesionalisme",
+      "difficulty": "mixed",
+      "prompt": "Atasan menugaskan pekerjaan di luar kompetensi Anda namun relevan dengan tim. Anda ...",
+      "options": [
+        {
+          "id": "a7d5f9119c24f358",
+          "text": "Menerima tanpa mengklarifikasi meski belum memahami risiko",
+          "score": 2
+        },
+        {
+          "id": "87f47125a92d9cca",
+          "text": "Mempelajari materi sendiri sebelum meminta bantuan",
+          "score": 3
+        },
+        {
+          "id": "9e6ce3a89a87039f",
+          "text": "Mengklarifikasi hasil yang diharapkan, mempelajari materi, dan meminta supervisi yang diperlukan",
+          "score": 5
+        },
+        {
+          "id": "65a30b9180353c7f",
+          "text": "Menolak hanya karena tugas baru",
+          "score": 1
+        },
+        {
+          "id": "b629ca5d255cee66",
+          "text": "Menerima dan meminta contoh hasil sebelumnya",
+          "score": 4
+        }
+      ],
+      "bestOptionId": "9e6ce3a89a87039f",
+      "explanation": "Profesionalisme menuntut pengembangan kompetensi dan pengelolaan risiko.",
+      "fingerprint": "085937959357ea249bec7e4fbe613ee66129606df867a3e44c529f68be0b4c17"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-33",
+      "section": "TKP",
+      "topic": "Profesionalisme",
+      "difficulty": "mixed",
+      "prompt": "Dua pekerjaan penting memiliki tenggat bersamaan. Anda ...",
+      "options": [
+        {
+          "id": "d28c55ad6fecf5cb",
+          "text": "Mengerjakan berdasarkan urutan masuk dan memberi kabar jika terlambat",
+          "score": 3
+        },
+        {
+          "id": "dde0c9d4cc74935e",
+          "text": "Menunda keduanya karena bingung",
+          "score": 1
+        },
+        {
+          "id": "139065d44b23d181",
+          "text": "Bergantian mengerjakan tanpa menentukan prioritas",
+          "score": 2
+        },
+        {
+          "id": "3e09e9155a68e1ca",
+          "text": "Menilai urgensi dan dampak, menyusun prioritas, serta mengonfirmasi penyesuaian dengan pihak terkait",
+          "score": 5
+        },
+        {
+          "id": "4c82c68810f0a626",
+          "text": "Membuat jadwal realistis dan mengerjakan tugas prioritas terlebih dahulu",
+          "score": 4
+        }
+      ],
+      "bestOptionId": "3e09e9155a68e1ca",
+      "explanation": "Prioritas berbasis dampak dan komunikasi mencegah keterlambatan yang tidak terkelola.",
+      "fingerprint": "61a664d17ff86afaa4bd1a2e8ca4fec853ad0a1fcab8d917eb0b2993df4c157c"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-34",
+      "section": "TKP",
+      "topic": "Profesionalisme",
+      "difficulty": "mixed",
+      "prompt": "Rekan meminta Anda menandatangani pemeriksaan yang sebenarnya belum dilakukan. Anda ...",
+      "options": [
+        {
+          "id": "ab77efdefeaf2e26",
+          "text": "Menandatangani karena mempercayai rekan",
+          "score": 1
+        },
+        {
+          "id": "67471fb3131f4f72",
+          "text": "Menolak, menjelaskan pentingnya pemeriksaan, dan menawarkan menyelesaikannya sesuai prosedur",
+          "score": 5
+        },
+        {
+          "id": "644fd92b2bff004f",
+          "text": "Meminta konfirmasi supervisor sebelum menyetujui dokumen",
+          "score": 3
+        },
+        {
+          "id": "8439c9c109604a54",
+          "text": "Menolak menandatangani sampai pemeriksaan dilakukan",
+          "score": 4
+        },
+        {
+          "id": "995ba556668d4e96",
+          "text": "Menunda dokumen tanpa memberi alasan",
+          "score": 2
+        }
+      ],
+      "bestOptionId": "67471fb3131f4f72",
+      "explanation": "Akuntabilitas mensyaratkan bukti pemeriksaan sebelum pengesahan.",
+      "fingerprint": "d7968fa6581b4560706f9563408d55c4c994313fe476e1516cda23226289f4b7"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-35",
+      "section": "TKP",
+      "topic": "Profesionalisme",
+      "difficulty": "mixed",
+      "prompt": "Pekerjaan Anda dikritik dalam evaluasi. Anda ...",
+      "options": [
+        {
+          "id": "68783dd56b80dc74",
+          "text": "Menganggap kritik tidak relevan tanpa menilai isinya",
+          "score": 2
+        },
+        {
+          "id": "3468fea82e274462",
+          "text": "Meminta penjelasan tambahan agar dapat memahami kritik",
+          "score": 3
+        },
+        {
+          "id": "8d3d7c421d90d1ed",
+          "text": "Menyalahkan rekan untuk menghindari evaluasi",
+          "score": 1
+        },
+        {
+          "id": "a9aa6e4344fe3938",
+          "text": "Meminta contoh spesifik, membuat rencana perbaikan, dan menyepakati cara mengevaluasi hasil",
+          "score": 5
+        },
+        {
+          "id": "d2ac048aecb9b219",
+          "text": "Menerima kritik dan mencatat bagian yang perlu diperbaiki",
+          "score": 4
+        }
+      ],
+      "bestOptionId": "a9aa6e4344fe3938",
+      "explanation": "Profesionalisme terlihat dari penerimaan masukan dan tindak lanjut terukur.",
+      "fingerprint": "f7430faffa169b4f7e9cc7c460540722c7e92459302bbd79034cae3318b0523f"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-36",
+      "section": "TKP",
+      "topic": "Profesionalisme",
+      "difficulty": "mixed",
+      "prompt": "Anda mengetahui terdapat prosedur baru yang mengubah pekerjaan rutin. Anda ...",
+      "options": [
+        {
+          "id": "b066d41f51f77c88",
+          "text": "Mempelajari dokumen resmi, mengonfirmasi bagian yang belum jelas, dan menyesuaikan proses serta memberi informasi ke tim",
+          "score": 5
+        },
+        {
+          "id": "5fb07636295b166d",
+          "text": "Memakai prosedur lama sampai mendapat teguran",
+          "score": 2
+        },
+        {
+          "id": "100e8635c2f74b13",
+          "text": "Menanyakan ringkasan prosedur kepada rekan",
+          "score": 3
+        },
+        {
+          "id": "e3e8dba0eafd7064",
+          "text": "Membaca prosedur dan segera menyesuaikan pekerjaan sendiri",
+          "score": 4
+        },
+        {
+          "id": "1c83e339d3aa4bef",
+          "text": "Mengabaikan aturan baru karena cara lama lebih nyaman",
+          "score": 1
+        }
+      ],
+      "bestOptionId": "b066d41f51f77c88",
+      "explanation": "Kepatuhan, pembaruan pengetahuan, dan koordinasi menjaga mutu pekerjaan.",
+      "fingerprint": "ddf81c8bd1ad4beb1e42ed339cc24fee4742e0705da96ea49f6ef85038f8dfb4"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-37",
+      "section": "TKP",
+      "topic": "Profesionalisme",
+      "difficulty": "mixed",
+      "prompt": "Dalam proyek, hasil kerja vendor tidak sesuai spesifikasi. Anda ...",
+      "options": [
+        {
+          "id": "bb365a831eed02dd",
+          "text": "Melaporkan ketidaksesuaian kepada penanggung jawab",
+          "score": 4
+        },
+        {
+          "id": "bb01be2170134f14",
+          "text": "Memperbaiki sendiri tanpa mencatat masalah jika bisa",
+          "score": 2
+        },
+        {
+          "id": "3141fbaf9d9bbe96",
+          "text": "Menerima hasil tanpa verifikasi agar cepat selesai",
+          "score": 1
+        },
+        {
+          "id": "2d36c5b43313a3f6",
+          "text": "Menghubungi vendor untuk meminta klarifikasi",
+          "score": 3
+        },
+        {
+          "id": "aeec86a0fd2bfcf8",
+          "text": "Mencatat ketidaksesuaian, memeriksa kontrak, berkoordinasi dan meminta koreksi melalui mekanisme resmi",
+          "score": 5
+        }
+      ],
+      "bestOptionId": "aeec86a0fd2bfcf8",
+      "explanation": "Pengelolaan kualitas membutuhkan dokumentasi dan langkah koreksi resmi.",
+      "fingerprint": "cba6359094eb8fd1984616dc0c750043e2150025f33297c04035c5dd642f44bc"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-38",
+      "section": "TKP",
+      "topic": "Profesionalisme",
+      "difficulty": "mixed",
+      "prompt": "Anda diminta memberikan analisis di rapat, tetapi data belum cukup. Anda ...",
+      "options": [
+        {
+          "id": "12ea59d0ce578a1b",
+          "text": "Memberi dugaan tanpa membedakan fakta dan asumsi",
+          "score": 2
+        },
+        {
+          "id": "6ee4cf31f4f477c7",
+          "text": "Meminta rapat ditunda sampai seluruh data tersedia",
+          "score": 3
+        },
+        {
+          "id": "12073139e1eef307",
+          "text": "Mengarang angka agar terlihat siap",
+          "score": 1
+        },
+        {
+          "id": "74fa76b9676ef658",
+          "text": "Menyampaikan hanya data yang pasti dan meminta waktu lanjutan",
+          "score": 4
+        },
+        {
+          "id": "0dee50dd736a2b9c",
+          "text": "Menjelaskan keterbatasan, menyampaikan temuan sementara yang valid, dan mengusulkan data tambahan",
+          "score": 5
+        }
+      ],
+      "bestOptionId": "0dee50dd736a2b9c",
+      "explanation": "Profesionalisme mengutamakan kejujuran mengenai keterbatasan dan langkah tindak lanjut.",
+      "fingerprint": "65fd5cf847349ddb148679ff9b0f309c972411c50269052e417127a244131724"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-39",
+      "section": "TKP",
+      "topic": "Anti radikalisme",
+      "difficulty": "mixed",
+      "prompt": "Dalam grup kantor beredar ajakan untuk memaksa orang lain mengikuti suatu keyakinan. Anda ...",
+      "options": [
+        {
+          "id": "437ffa437f1cce60",
+          "text": "Menghindari penyebaran dan meminta pengelola grup memoderasi",
+          "score": 3
+        },
+        {
+          "id": "b66f41cb488d47e7",
+          "text": "Mendukung pemaksaan demi keseragaman",
+          "score": 1
+        },
+        {
+          "id": "7f0c4e044a498c24",
+          "text": "Menyampaikan penolakan terhadap pemaksaan dengan tenang",
+          "score": 4
+        },
+        {
+          "id": "d89152356f284a7d",
+          "text": "Tidak mendukung atau menyebarkan, menanggapi dengan prinsip penghormatan hak dan melaporkan sesuai prosedur jika diperlukan",
+          "score": 5
+        },
+        {
+          "id": "81937111dc22fd4b",
+          "text": "Keluar dari grup tanpa mengambil langkah lain",
+          "score": 2
+        }
+      ],
+      "bestOptionId": "d89152356f284a7d",
+      "explanation": "Menolak pemaksaan secara proporsional dan menjaga ruang yang menghormati perbedaan.",
+      "fingerprint": "0266da285b47b0f7371b1a3d982c0443ac19fc66c0958c7034477721e2978a8c"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-40",
+      "section": "TKP",
+      "topic": "Anti radikalisme",
+      "difficulty": "mixed",
+      "prompt": "Seorang rekan menyampaikan pendapat politik berbeda secara damai dan sesuai aturan. Anda ...",
+      "options": [
+        {
+          "id": "9789829ef3f44b42",
+          "text": "Menghindari perdebatan politik di ruang kerja",
+          "score": 3
+        },
+        {
+          "id": "b06b3e4cf3dfaa77",
+          "text": "Mendengarkan dengan sopan dan mengalihkan ke pekerjaan",
+          "score": 4
+        },
+        {
+          "id": "92e4102ca92af9e5",
+          "text": "Mengurangi interaksi hanya karena pendapatnya berbeda",
+          "score": 2
+        },
+        {
+          "id": "e7ff767f2d6d92d8",
+          "text": "Melabeli rekan sebagai ancaman tanpa bukti",
+          "score": 1
+        },
+        {
+          "id": "3d31dd518426ff4f",
+          "text": "Menghargai hak berpendapat, menjaga netralitas kedinasan, dan tetap bekerja sama",
+          "score": 5
+        }
+      ],
+      "bestOptionId": "3d31dd518426ff4f",
+      "explanation": "Perbedaan pandangan yang sah tidak sama dengan kekerasan atau ekstremisme.",
+      "fingerprint": "5c6be1cbbef43de90e0ff50bf29ef9d82a2139c169341e1adbd8eca6c0f3c3d9"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-41",
+      "section": "TKP",
+      "topic": "Anti radikalisme",
+      "difficulty": "mixed",
+      "prompt": "Dalam diskusi warga, seseorang menjustifikasi kekerasan untuk mencapai tujuan sosial. Anda ...",
+      "options": [
+        {
+          "id": "e795d9db38ce414d",
+          "text": "Mengalihkan diskusi ke penyelesaian damai",
+          "score": 3
+        },
+        {
+          "id": "e0bf317e219cfda8",
+          "text": "Menolak pembenaran kekerasan, mendorong solusi damai dan jalur hukum; melapor jika ada ancaman nyata",
+          "score": 5
+        },
+        {
+          "id": "6be21a20719da517",
+          "text": "Menyampaikan bahwa kekerasan bukan solusi",
+          "score": 4
+        },
+        {
+          "id": "95ed05c3c59461f1",
+          "text": "Menyetujui kekerasan jika tujuannya dianggap baik",
+          "score": 1
+        },
+        {
+          "id": "10aa5f31830297d2",
+          "text": "Meninggalkan diskusi tanpa mendukung atau menanggapi",
+          "score": 2
+        }
+      ],
+      "bestOptionId": "e0bf317e219cfda8",
+      "explanation": "Penolakan kekerasan dan penyelesaian damai melindungi hak serta keselamatan.",
+      "fingerprint": "7b9ffcc604b046ed5e1da2fc9a8bae2d871cee6a16ec683f21c3763861c56969"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-42",
+      "section": "TKP",
+      "topic": "Anti radikalisme",
+      "difficulty": "mixed",
+      "prompt": "Anda menerima materi provokatif yang menuduh kelompok tertentu tanpa bukti. Anda ...",
+      "options": [
+        {
+          "id": "fac0849b8a911bd4",
+          "text": "Berhenti menyebarkan dan mengingatkan pengirim untuk verifikasi",
+          "score": 4
+        },
+        {
+          "id": "4a60531505142899",
+          "text": "Menghapus materi dan tidak berinteraksi",
+          "score": 3
+        },
+        {
+          "id": "4ef96b3bcd97b080",
+          "text": "Meneruskan dengan alasan ingin meminta pendapat tanpa konteks",
+          "score": 2
+        },
+        {
+          "id": "30ef710af606ce38",
+          "text": "Tidak meneruskan, memeriksa sumber, dan menyampaikan koreksi serta melapor jika melanggar aturan",
+          "score": 5
+        },
+        {
+          "id": "f49bd56f048ae013",
+          "text": "Menyebarkan materi sebagai fakta",
+          "score": 1
+        }
+      ],
+      "bestOptionId": "30ef710af606ce38",
+      "explanation": "Literasi informasi dan penolakan prasangka membantu mencegah provokasi.",
+      "fingerprint": "166eda13281a9f2ea4b5b26650856b7ec64956316a0990ee685a1020d338d58c"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-43",
+      "section": "TKP",
+      "topic": "Anti radikalisme",
+      "difficulty": "mixed",
+      "prompt": "Panitia kegiatan ingin menutup partisipasi warga karena stereotip ideologis yang tidak didukung bukti perilaku. Anda ...",
+      "options": [
+        {
+          "id": "7f67eaf8a0bf0f91",
+          "text": "Menerima keputusan tanpa menilai alasannya",
+          "score": 2
+        },
+        {
+          "id": "0b6ad85ad18b62f8",
+          "text": "Mengusulkan kriteria partisipasi objektif dan sesuai hukum serta mencegah diskriminasi",
+          "score": 5
+        },
+        {
+          "id": "5b7858e3f457012f",
+          "text": "Meminta panitia menjelaskan dasar keputusan",
+          "score": 4
+        },
+        {
+          "id": "d541a54892b13da8",
+          "text": "Mengajukan agar keputusan ditinjau pihak berwenang",
+          "score": 3
+        },
+        {
+          "id": "c127b0c668f23864",
+          "text": "Mendorong pengucilan lebih luas",
+          "score": 1
+        }
+      ],
+      "bestOptionId": "0b6ad85ad18b62f8",
+      "explanation": "Penilaian berdasarkan tindakan dan aturan lebih tepat daripada tuduhan berbasis identitas.",
+      "fingerprint": "65d16f5a4c1f45f74b5fad069ddbfb64eaaa6a31b1ec3bcfb5e2b6449b302a28"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-44",
+      "section": "TKP",
+      "topic": "Anti radikalisme",
+      "difficulty": "mixed",
+      "prompt": "Seseorang di lingkungan kerja menerima ancaman karena menolak ajakan yang memaksa kehendak. Anda ...",
+      "options": [
+        {
+          "id": "ce5626eaeb99190e",
+          "text": "Mendukung keselamatan korban, menjaga kerahasiaan yang diperlukan, dan menghubungkan dengan kanal pelaporan resmi",
+          "score": 5
+        },
+        {
+          "id": "05aacb75d94c1cb1",
+          "text": "Menyarankan korban melapor dan menawarkan pendampingan",
+          "score": 4
+        },
+        {
+          "id": "724726ab42ddca08",
+          "text": "Menyarankan korban menghindari pelaku tanpa langkah lanjutan",
+          "score": 2
+        },
+        {
+          "id": "35a3d55b9d3fc3e0",
+          "text": "Menyebarkan identitas korban tanpa persetujuan",
+          "score": 1
+        },
+        {
+          "id": "74b64ef8cd773dfc",
+          "text": "Memberikan informasi kontak pengaduan",
+          "score": 3
+        }
+      ],
+      "bestOptionId": "ce5626eaeb99190e",
+      "explanation": "Keselamatan, dukungan, dan mekanisme pelaporan tepat mengurangi risiko serta melindungi korban.",
+      "fingerprint": "d54052fc430e1361c974f16f9d8e87fc66583ba2c375a396f83a66435e3caed6"
+    },
+    {
+      "id": "SKD-20261225-001-TKP-45",
+      "section": "TKP",
+      "topic": "Anti radikalisme",
+      "difficulty": "mixed",
+      "prompt": "Dalam program edukasi kebangsaan, peserta memiliki latar keyakinan beragam. Anda ...",
+      "options": [
+        {
+          "id": "8a38bf2faa79d7fd",
+          "text": "Membatasi diskusi karena khawatir akan perbedaan",
+          "score": 2
+        },
+        {
+          "id": "10ef8d18e0539bd3",
+          "text": "Memaksakan keseragaman keyakinan peserta",
+          "score": 1
+        },
+        {
+          "id": "3948d985c77e38f5",
+          "text": "Merancang dialog tentang nilai konstitusional, toleransi, dan penyelesaian konflik tanpa kekerasan yang melibatkan semua peserta",
+          "score": 5
+        },
+        {
+          "id": "42a91d16d0653e30",
+          "text": "Membagikan materi resmi tentang penghormatan perbedaan",
+          "score": 3
+        },
+        {
+          "id": "0f426275783bceb4",
+          "text": "Menyampaikan prinsip toleransi dan membuka sesi tanya jawab",
+          "score": 4
+        }
+      ],
+      "bestOptionId": "3948d985c77e38f5",
+      "explanation": "Pendidikan antikekerasan menumbuhkan toleransi, partisipasi, dan pemahaman nilai kebangsaan.",
+      "fingerprint": "3a61d9a4301966cc5c08178a472ca4c84995edf3b0255c335e5ff2ab589cb9dc"
+    }
+  ]
+}

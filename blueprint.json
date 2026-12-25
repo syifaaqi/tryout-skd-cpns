@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0",
+  "regulation": {
+    "name": "KepmenPANRB Nomor 674 Tahun 2026",
+    "url": "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf",
+    "checkedAt": "2026-12-25",
+    "sections": "Lampiran I F; Lampiran II"
+  },
+  "durationMinutes": 100,
+  "accessibleDurationMinutes": 130,
+  "passingGrades": {
+    "general": {
+      "TWK": 65,
+      "TIU": 80,
+      "TKP": 166
+    },
+    "cumLaudeDiaspora": {
+      "total": 311,
+      "TIU": 85
+    },
+    "disabilityPapua": {
+      "total": 286,
+      "TIU": 60
+    },
+    "athlete": null
+  },
+  "blueprint": {
+    "TWK": {
+      "Nasionalisme": 6,
+      "Integritas": 6,
+      "Bela negara": 6,
+      "Empat konsensus kebangsaan": 6,
+      "Bahasa Indonesia": 6
+    },
+    "TIU": {
+      "Silogisme": 3,
+      "Penalaran induktif": 3,
+      "Analitis": 4,
+      "Berhitung": 4,
+      "Deret angka": 4,
+      "Perbandingan kuantitatif": 4,
+      "Soal cerita": 5,
+      "Figural serial": 3,
+      "Figural analogi": 3,
+      "Figural matriks": 2
+    },
+    "TKP": {
+      "Pelayanan publik": 8,
+      "Jejaring kerja": 8,
+      "Sosial budaya": 7,
+      "Adaptasi TIK": 7,
+      "Profesionalisme": 8,
+      "Anti radikalisme": 7
+    }
+  },
+  "requiredCounts": {
+    "TWK": 30,
+    "TIU": 35,
+    "TKP": 45
+  },
+  "questionFields": {
+    "id": "globally unique opaque string",
+    "section": "TWK | TIU | TKP",
+    "topic": "exact label in blueprint",
+    "difficulty": "mixed | easy | medium | hard",
+    "prompt": "string",
+    "options": "array of five {id,text,score} objects; unique stable id; TWK/TIU one 5 and four 0s, TKP permutation 1..5",
+    "bestOptionId": "id of option with score 5",
+    "explanation": "reasoning, solution or best-response rationale",
+    "display": "optional monospace for visual patterns",
+    "fingerprint": "SHA256 of NFKC normalized casefolded prompt; whitespace collapsed, trimmed; preserve visual symbols and punctuation"
+  },
+  "note": "Blueprint counts by subtopic are a proposed distribution, not official quotas. Re-check JDIH before each package."
+}
