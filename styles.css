@@ -2,3 +2,18 @@
 @media(max-width:900px){.package-list{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:1.4fr 1fr;padding:30px;gap:18px}.exam-layout{grid-template-columns:minmax(0,1fr) 255px}.palette{padding:14px}.numbers{grid-template-columns:repeat(7,1fr)}}
 @media(max-width:650px){.topbar{padding:12px 14px;gap:8px;align-items:flex-start;flex-wrap:wrap;position:relative}.brand{font-size:18px}.brandmark{width:36px;height:36px}.brand small{font-size:10px}nav{gap:0;flex-wrap:wrap}nav a{font-size:13px;padding:7px 8px}.container{padding:20px 14px 40px}.hero{grid-template-columns:1fr;padding:25px;border-radius:18px}.hero h1{font-size:34px}.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:15px}.hero-stat{flex-direction:column;gap:3px;font-size:11px;text-align:center}.hero-stat strong{font-size:24px}.hero-stat+.hero-stat{padding-top:0;border-top:none;border-left:1px solid #ffffff28}.package-list,.form-grid{grid-template-columns:1fr}.three{gap:7px}.metric{padding:12px}.metric strong{font-size:24px}.metric small{font-size:11px}.panel{padding:17px}.exam-layout{display:flex;flex-direction:column;gap:14px}.question,.palette{width:100%;position:static}.exam-top h1{font-size:18px}.timer{font-size:19px;padding:8px 10px}.question h2{font-size:17px}.option{padding:10px;gap:9px}.exam-actions .button{font-size:13px;padding:9px 11px}.numbers{grid-template-columns:repeat(11,1fr)}.section-head h2{font-size:22px}.result-hero{align-items:flex-start;flex-direction:column}.topic-row{grid-template-columns:1.3fr 1fr 44px;gap:6px;font-size:13px}.page-title{font-size:28px}}
 @media print{body{background:white;color:#111;font-size:11pt}.topbar,footer,.no-print,#toast,dialog,.button-row,.toolbar,.skip{display:none!important}.container{max-width:none;margin:0;padding:0}.print-only{display:block!important}.result-hero{background:white!important;color:#000!important;border:1px solid #ddd}.result-hero p,.score small{color:#333!important}.panel,.metric,.review-item{box-shadow:none}.review-item{break-inside:avoid}.review-opt.best{border:1px solid #16836e}.review-opt.chosen{border:1px solid #bd7c21}.print-break{break-before:page}.bar{print-color-adjust:exact;-webkit-print-color-adjust:exact}.review-item h3{font-size:12pt}}
+
+/* Embedded PNG diagrams and actual HTML number tables. */
+.q-media{margin:12px 0 20px;max-width:100%;overflow-x:auto;border:1px solid #e6ebeb;border-radius:10px;background:white;padding:8px}
+.q-media img{display:block;max-width:100%;height:auto;margin:auto}
+.q-serial img{width:100%;max-width:1100px;min-width:580px}
+.q-option-image{display:inline-block;vertical-align:middle;width:124px;max-width:100%;height:auto;border:1px solid #e1e8e8;border-radius:6px;background:#fff}
+.q-table-wrap{overflow:auto;margin:12px 0 22px}
+.q-number-table{border-collapse:collapse;margin:0 auto;background:white;font-variant-numeric:tabular-nums}
+.q-number-table td{border:1.5px solid #647983;min-width:58px;height:48px;padding:8px 12px;text-align:center;font-weight:650;color:#172b35}
+.q-number-table .q-missing{background:#e9f5f0;font-weight:800}
+.q-blocks td:nth-child(2){border-right:3px solid #152b35}.q-blocks tr:nth-child(2) td{border-bottom:3px solid #152b35}
+.q-series-text{white-space:pre-line;line-height:1.7}
+.review-opt .q-option-image{width:100px;margin:4px 10px 4px 6px}
+@media(max-width:600px){.q-option-image{width:106px}.q-number-table td{min-width:44px;height:42px;padding:6px}}
+@media print{.q-media{overflow:visible;break-inside:avoid}.q-media img,.q-serial img{min-width:0;max-width:100%;height:auto}.q-option-image{width:80px}.q-number-table{break-inside:avoid}}
